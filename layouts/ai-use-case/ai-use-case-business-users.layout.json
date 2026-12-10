@@ -1,0 +1,3047 @@
+{
+  "format": "cdgc-layout-export/1",
+  "exportedAt": "2026-12-10",
+  "source": {},
+  "layout": {
+    "name": "AI Use Case - Business Users",
+    "description": "",
+    "kind": "page",
+    "assetType": "com.infa.ccgf.models.AIGovernance.UseCase",
+    "order": 1,
+    "audience": {
+      "all": true
+    },
+    "tabs": [
+      {
+        "id": "overview",
+        "blocks": [
+          {
+            "layout": "vertical-split-aab",
+            "columns": [
+              [
+                {
+                  "widget": "description-attribute",
+                  "title": "Description"
+                },
+                {
+                  "widget": "governance-asset-attributes",
+                  "title": "Overview & Business Context",
+                  "columns": 2,
+                  "attributes": [
+                    "core.externalId",
+                    "com.infa.ccgf.models.AIGovernance.UseCaseStage",
+                    "Product Stage",
+                    "Lifecycle_Action",
+                    "com.infa.ccgf.models.AIGovernance.Goals",
+                    "com.infa.ccgf.models.AIGovernance.Benefits",
+                    "com.infa.ccgf.models.AIGovernance.KeyDeliverables",
+                    "com.infa.ccgf.models.AIGovernance.Budget"
+                  ]
+                },
+                {
+                  "widget": "governance-asset-attributes",
+                  "title": "Intake Answers",
+                  "columns": 2,
+                  "attributes": [
+                    "Q1.1-Which entity does AI apply to?",
+                    "Q1.2-Which business function applies?",
+                    "Q2.1-What problem does this solve?",
+                    "Q2.2-Intended use: what will AI improve?",
+                    "Q2.3-Is AI output shared externally?"
+                  ]
+                },
+                {
+                  "widget": "governance-asset-attributes",
+                  "title": "Risk Tiers & Governance Frameworks",
+                  "columns": 2,
+                  "attributes": [
+                    "AI Criticality Level",
+                    "AI_Risk_Tier",
+                    "Business Criticality",
+                    "ICT_Criticality",
+                    "DQ_Severity",
+                    "EU_AI_Act_Risk",
+                    "EU AI Act Risk Category",
+                    "NIST AI RMF Risk Rating",
+                    "ISO 42001 AI Risk Level",
+                    "Applicable AI-Governance Frameworks",
+                    "Reasoning"
+                  ]
+                },
+                {
+                  "widget": "governance-asset-attributes",
+                  "title": "Regulatory, Legal & Data Privacy",
+                  "columns": 2,
+                  "attributes": [
+                    "Regulatory Applicability Level",
+                    "GxP Relevant",
+                    "Regulatory Domains",
+                    "Data Classification",
+                    "Contains_PII",
+                    "Contains_PHI",
+                    "Cardholder_Data",
+                    "SOX_Relevant",
+                    "Special-Category Data for Bias Detection",
+                    "Special-Category Data Legal Basis",
+                    "Art 4a Necessity Justification",
+                    "Special-Category Data Safeguards"
+                  ]
+                },
+                {
+                  "widget": "governance-asset-attributes",
+                  "title": "EU AI Act & Compliance Evidence",
+                  "columns": 2,
+                  "attributes": [
+                    "EU AI Act Market Status",
+                    "EU AI Act Role",
+                    "EU AI Act Annex III Area",
+                    "EU AI Act Conformity Status",
+                    "Fundamental Rights Impact Assessment",
+                    "EU AI Act Transparency Obligation",
+                    "SME/SMC Simplified Form",
+                    "Substantial Modification Screen",
+                    "CE Marking Confirmed",
+                    "Signed DoC Status",
+                    "EU Authorised Representative",
+                    "EU DB Registration ID",
+                    "Notified Body Name",
+                    "Notified Body ID",
+                    "Notified Body Certificate No.",
+                    "Annex IV Dossier Status",
+                    "GPAI Model",
+                    "GPAI Systemic Risk",
+                    "GPAI Code of Practice Status",
+                    "GPAI Copyright Policy Link",
+                    "GPAI Training-Data Summary URL",
+                    "Document Links"
+                  ]
+                },
+                {
+                  "widget": "governance-asset-attributes",
+                  "title": "Model Performance, Monitoring & Operations",
+                  "columns": 2,
+                  "attributes": [
+                    "Accuracy Acceptance Threshold",
+                    "Accuracy Threshold Unit",
+                    "Bias Acceptance Threshold",
+                    "Bias Threshold Unit",
+                    "Bias-Testing Data Status",
+                    "Drift Acceptance Threshold",
+                    "Drift Threshold Unit",
+                    "Fairness Metrics Status",
+                    "PMM Review Cadence",
+                    "Log Retention Months",
+                    "Log Storage URI",
+                    "Serious Incident Authority Ref",
+                    "Serious Incident Severity",
+                    "AI Literacy Verified",
+                    "AI Literacy Curriculum Link",
+                    "Complaint Redress Channel"
+                  ]
+                }
+              ],
+              [
+                {
+                  "widget": "stakeholders-mini",
+                  "title": "Stakeholders"
+                },
+                {
+                  "widget": "associated-ai-agents",
+                  "title": "AI Agents"
+                },
+                {
+                  "widget": "associated-usecase-to-ai-models",
+                  "title": "AI Models"
+                },
+                {
+                  "widget": "associated-ai-systems",
+                  "title": "AI Systems"
+                },
+                {
+                  "widget": "associated-data-sources",
+                  "title": "Data"
+                },
+                {
+                  "widget": "review-dates-properties",
+                  "title": "Review Dates"
+                },
+                {
+                  "widget": "life-cycle-properties",
+                  "title": "Status"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "risks-and-mitigations",
+        "blocks": [
+          {
+            "layout": "vertical-split",
+            "columns": [
+              [
+                {
+                  "widget": "risks-mitigations-overview",
+                  "title": "Overview"
+                }
+              ]
+            ]
+          },
+          {
+            "layout": "vertical-split",
+            "columns": [
+              [
+                {
+                  "widget": "risks-mitigations-panel",
+                  "title": "Risks and Mitigations",
+                  "options": {
+                    "filterable": true,
+                    "tableProps": {
+                      "sortable": true,
+                      "showPreview": true,
+                      "hiddenColumns": {},
+                      "columnsOrder": [
+                        "name",
+                        "dueDate",
+                        "status",
+                        "score",
+                        "associatedMitigations",
+                        "justification",
+                        "stakeholders"
+                      ],
+                      "pageSize": 25
+                    },
+                    "subViewTableProps": {
+                      "mitigationPlans": {
+                        "filterable": true,
+                        "sortable": true,
+                        "hiddenColumns": {},
+                        "columnsOrder": [
+                          "name",
+                          "dueDate",
+                          "status",
+                          "associatedRisks",
+                          "actions",
+                          "evidence",
+                          "stakeholders"
+                        ],
+                        "pageSize": 25
+                      }
+                    }
+                  }
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "questionnaire",
+        "blocks": [
+          {
+            "layout": "vertical-split",
+            "columns": [
+              [
+                {
+                  "widget": "questionnaire-overview",
+                  "title": "Overview"
+                }
+              ]
+            ]
+          },
+          {
+            "layout": "vertical-split",
+            "columns": [
+              [
+                {
+                  "widget": "questionnaire-table",
+                  "title": "Questionnaires",
+                  "options": {
+                    "filterable": true,
+                    "tableProps": {
+                      "sortable": true,
+                      "showPreview": true,
+                      "hiddenColumns": {},
+                      "columnsOrder": [
+                        "name",
+                        "dueDate",
+                        "completion",
+                        "stakeholders"
+                      ],
+                      "pageSize": 25
+                    }
+                  }
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "relationships",
+        "full": {
+          "widget": "relationships",
+          "title": "",
+          "options": {
+            "filterable": true,
+            "tableProps": {
+              "sortable": false,
+              "showPreview": true,
+              "settings": {
+                "density": "cozy"
+              },
+              "hiddenColumns": {
+                "core.location": true
+              },
+              "columnsOrder": [
+                "core.name",
+                "core.classType",
+                "path"
+              ],
+              "pageSize": 25
+            },
+            "defaultView": "graph"
+          }
+        }
+      },
+      {
+        "id": "stakeholders",
+        "full": {
+          "widget": "stakeholders",
+          "title": "Stakeholders",
+          "options": {
+            "filterable": true,
+            "tableProps": {
+              "sortable": true,
+              "showPreview": false,
+              "sortedColumns": {
+                "displayRoleName": "ascending"
+              },
+              "settings": {
+                "density": "cozy"
+              },
+              "hiddenColumns": {
+                "userOrigin": true
+              },
+              "columnsOrder": [
+                "displayName",
+                "displayRoleName",
+                "inheritanceStatus",
+                "userName",
+                "displayEmail"
+              ],
+              "pageSize": 25
+            }
+          }
+        }
+      },
+      {
+        "id": "tickets",
+        "full": {
+          "widget": "tickets",
+          "title": "Tickets",
+          "options": {
+            "filterable": true,
+            "tableProps": {
+              "sortable": true,
+              "showPreview": true,
+              "sortedColumns": {
+                "core.createdOn": "descending"
+              },
+              "settings": {
+                "density": "cozy"
+              },
+              "hiddenColumns": {
+                "core.createdOn": true
+              },
+              "columnsOrder": [
+                "com.infa.ccgf.models.issueManagement.issueTitle",
+                "description",
+                "com.infa.ccgf.models.issueManagement.issueType",
+                "com.infa.ccgf.models.issueManagement.issueStatus",
+                "asset",
+                "currentTaskOwner"
+              ],
+              "pageSize": 25
+            }
+          }
+        }
+      },
+      {
+        "id": "history",
+        "full": {
+          "widget": "history",
+          "title": "Audit History",
+          "options": {
+            "filterable": true,
+            "tableProps": {
+              "sortable": true,
+              "showPreview": false,
+              "sortedColumns": {
+                "core.timeseries.timestamp": "descending"
+              },
+              "settings": {
+                "density": "cozy"
+              },
+              "hiddenColumns": {
+                "core.events.eventClassType": true,
+                "core.changedatacapture.objectLocations": true,
+                "core.changedatacapture.objectClassType": true,
+                "core.changedatacapture.fromObjectClassType": true,
+                "core.changedatacapture.toObjectClassType": true,
+                "core.changedatacapture.traceId": true
+              },
+              "columnsOrder": [
+                "core.timeseries.timestamp",
+                "core.classTypes",
+                "core.changedatacapture.operation",
+                "core.changedatacapture.attributes",
+                "core.changedatacapture.previousAttributes",
+                "core.changedatacapture.contentModifiedBy"
+              ],
+              "pageSize": 25
+            }
+          }
+        }
+      }
+    ]
+  },
+  "attributes": [
+    {
+      "name": "Product Stage",
+      "datatype": "Dropdown::SingleSelect",
+      "constraint": {
+        "constraintType": "LIST_OF_VALUES",
+        "enums": [
+          {
+            "code": "PoC",
+            "customizable": true,
+            "label": "PoC"
+          },
+          {
+            "code": "MVP",
+            "customizable": true,
+            "label": "MVP"
+          },
+          {
+            "code": "Soft Launch",
+            "customizable": true,
+            "label": "Soft Launch"
+          },
+          {
+            "code": "Scale",
+            "customizable": true,
+            "label": "Scale"
+          }
+        ],
+        "values": null
+      },
+      "defaultValues": [],
+      "placeholderText": "Product-stage vocabulary for progressive governance (PoC to Scale).",
+      "multivalued": false,
+      "mandatory": false,
+      "searchable": true,
+      "metric": false,
+      "assetTypes": [
+        {
+          "className": "com.infa.ccgf.models.AIGovernance.UseCase",
+          "conditions": []
+        }
+      ],
+      "description": "Product-stage vocabulary for progressive governance (PoC to Scale)."
+    },
+    {
+      "name": "Lifecycle_Action",
+      "datatype": "Dropdown::SingleSelect",
+      "constraint": {
+        "constraintType": "LIST_OF_VALUES",
+        "enums": [
+          {
+            "code": "Publish",
+            "customizable": true,
+            "label": "Publish"
+          },
+          {
+            "code": "Obsolete",
+            "customizable": true,
+            "label": "Obsolete"
+          }
+        ],
+        "values": null
+      },
+      "defaultValues": [],
+      "placeholderText": "Requested lifecycle action (drives lifecycle-change routing).",
+      "multivalued": false,
+      "mandatory": false,
+      "searchable": true,
+      "metric": false,
+      "assetTypes": [
+        {
+          "className": "com.infa.ccgf.models.AIGovernance.UseCase",
+          "conditions": []
+        },
+        {
+          "className": "com.infa.ccgf.models.AIModel.AISystem",
+          "conditions": []
+        }
+      ],
+      "description": "Requested lifecycle action (drives lifecycle-change routing)."
+    },
+    {
+      "name": "Q1.1-Which entity does AI apply to?",
+      "datatype": "Dropdown::SingleSelect",
+      "constraint": {
+        "constraintType": "LIST_OF_VALUES",
+        "enums": [
+          {
+            "code": "FInance",
+            "customizable": true,
+            "label": "RetailCo FR entities"
+          },
+          {
+            "code": "HR",
+            "customizable": true,
+            "label": "RetailCo UK Ltd"
+          },
+          {
+            "code": "R&D",
+            "customizable": true,
+            "label": "RetailCo EU entities"
+          },
+          {
+            "code": "Marketing",
+            "customizable": true,
+            "label": "RetailCo North America"
+          },
+          {
+            "code": "Other",
+            "customizable": true,
+            "label": "Other"
+          }
+        ],
+        "values": []
+      },
+      "defaultValues": [
+        "FInance"
+      ],
+      "placeholderText": "What entity that this AI Use Case / Solution applies to?",
+      "multivalued": false,
+      "mandatory": false,
+      "searchable": true,
+      "metric": false,
+      "assetTypes": [
+        {
+          "className": "com.infa.ccgf.models.AIGovernance.UseCase",
+          "conditions": []
+        }
+      ],
+      "description": "What entity that this AI Use Case / Solution applies to?"
+    },
+    {
+      "name": "Q1.2-Which business function applies?",
+      "datatype": "Dropdown::SingleSelect",
+      "constraint": {
+        "constraintType": "LIST_OF_VALUES",
+        "enums": [
+          {
+            "code": "R&D",
+            "customizable": true,
+            "label": "R&D"
+          },
+          {
+            "code": "I&T",
+            "customizable": true,
+            "label": "I&T"
+          },
+          {
+            "code": "Operations",
+            "customizable": true,
+            "label": "Operations"
+          },
+          {
+            "code": "Finance",
+            "customizable": true,
+            "label": "Finance"
+          },
+          {
+            "code": "HR",
+            "customizable": true,
+            "label": "HR"
+          },
+          {
+            "code": "Legal",
+            "customizable": true,
+            "label": "Legal"
+          },
+          {
+            "code": "Strategy & Business Development",
+            "customizable": true,
+            "label": "Strategy & Business Development"
+          },
+          {
+            "code": "Corporate & External Affairs",
+            "customizable": true,
+            "label": "Corporate & External Affairs"
+          },
+          {
+            "code": "Enterprise Risk, Ethics and Compliance",
+            "customizable": true,
+            "label": "Enterprise Risk, Ethics and Compliance"
+          },
+          {
+            "code": "Enterprise Sustainability",
+            "customizable": true,
+            "label": "Enterprise Sustainability"
+          },
+          {
+            "code": "Facilities, Real Estate & Security",
+            "customizable": true,
+            "label": "Facilities, Real Estate & Security"
+          },
+          {
+            "code": "Procurement",
+            "customizable": true,
+            "label": "Procurement"
+          },
+          {
+            "code": "Other",
+            "customizable": true,
+            "label": "Other"
+          }
+        ],
+        "values": []
+      },
+      "defaultValues": [
+        "I&T"
+      ],
+      "placeholderText": "Which business function does the use case belong to?",
+      "multivalued": false,
+      "mandatory": false,
+      "searchable": true,
+      "metric": false,
+      "assetTypes": [
+        {
+          "className": "com.infa.ccgf.models.AIGovernance.UseCase",
+          "conditions": []
+        }
+      ],
+      "description": "Which business function does the use case belong to?"
+    },
+    {
+      "name": "Q2.1-What problem does this solve?",
+      "datatype": "TextField::MultiLineRichText",
+      "constraint": {
+        "constraintType": null,
+        "enums": [],
+        "values": []
+      },
+      "defaultValues": [
+        "<h3>Customer Support &amp; Operations</h3><ul><li><strong>Slow manual triage:</strong> \"Support agents spend ~12 minutes per ticket reading history, checking policies, and writing repetitive replies, creating a 14-hour first-response backlog.\"</li><li><strong>Inconsistent handoffs:</strong> \"Incoming requests are misrouted across teams ~20% of the time, causing delays and extra transfers.\"</li></ul><h3>Sales, Finance &amp; Back Office</h3><ul><li><strong>Repetitive data entry:</strong> \"Teams manually copy fields from PDFs and emails into the ERP, leading to ~6% keying errors and multi-day invoice delays.\"</li><li><strong>Fragmented lookup:</strong> \"Account managers waste time searching across wikis, decks, and CRM notes to answer basic RFP or policy questions.\"</li></ul><h3>Product, Engineering &amp; Risk</h3><ul><li><strong>Slow review cycles:</strong> \"Manual compliance and quality checks create a bottleneck before release, slowing turnaround on low-risk items.\"</li><li><strong>Missed patterns:</strong> \"High-volume logs and incident reports are reviewed reactively, so recurring issues are caught late.\"</li></ul>"
+      ],
+      "placeholderText": "What problem or inefficiency does this use case address?\"",
+      "multivalued": false,
+      "mandatory": false,
+      "searchable": true,
+      "metric": false,
+      "assetTypes": [
+        {
+          "className": "com.infa.ccgf.models.AIGovernance.UseCase",
+          "conditions": []
+        }
+      ],
+      "description": "What problem or inefficiency does this use case address?\""
+    },
+    {
+      "name": "Q2.2-Intended use: what will AI improve?",
+      "datatype": "TextField::MultiLineRichText",
+      "constraint": {
+        "constraintType": null,
+        "enums": [],
+        "values": []
+      },
+      "defaultValues": [
+        "<p>Examples - </p><p><br></p><h3>Store Operations &amp; Inventory</h3><ul><li><strong>Shelf availability:</strong> \"Enable store associates to spot low-stock and out-of-stock shelf gaps faster and trigger timely replenishment.\"</li><li><strong>Inventory forecasting:</strong> \"Improve demand forecasting accuracy across regional warehouses and stores to cut stockouts and overstock markdowns.\"</li></ul><h3>Customer Service &amp; E-Commerce</h3><ul><li><strong>Order &amp; return resolution:</strong> \"Enable faster resolution of WISMO (where is my order), return, and exchange inquiries with accurate policy guidance.\"</li><li><strong>Product discovery:</strong> \"Improve search relevance and personalized product recommendations across web and mobile storefronts.\"</li></ul><p><br></p>"
+      ],
+      "placeholderText": "",
+      "multivalued": false,
+      "mandatory": false,
+      "searchable": true,
+      "metric": false,
+      "assetTypes": [
+        {
+          "className": "com.infa.ccgf.models.AIGovernance.UseCase",
+          "conditions": []
+        }
+      ],
+      "description": ""
+    },
+    {
+      "name": "Q2.3-Is AI output shared externally?",
+      "datatype": "Dropdown::SingleSelect",
+      "constraint": {
+        "constraintType": "LIST_OF_VALUES",
+        "enums": [
+          {
+            "code": "No, output is used internally only",
+            "customizable": true,
+            "label": "No, output is used internally only"
+          },
+          {
+            "code": "Yes: partners, vendors",
+            "customizable": true,
+            "label": "Yes: partners, vendors"
+          },
+          {
+            "code": "Yes: regulators or authorities",
+            "customizable": true,
+            "label": "Yes: regulators or authorities"
+          },
+          {
+            "code": "Yes: customers or other related professionals",
+            "customizable": true,
+            "label": "Yes: customers or other related professionals"
+          },
+          {
+            "code": "Yes: the public (website, publications, social media)",
+            "customizable": true,
+            "label": "Yes: the public (website, publications, social media)"
+          }
+        ],
+        "values": []
+      },
+      "defaultValues": [
+        "No, output is used internally only"
+      ],
+      "placeholderText": "If this use case uses generative AI or a large language model (LLM), is any AI-generated output, or content based on it, shared outside ? ",
+      "multivalued": false,
+      "mandatory": false,
+      "searchable": true,
+      "metric": false,
+      "assetTypes": [
+        {
+          "className": "com.infa.ccgf.models.AIGovernance.UseCase",
+          "conditions": []
+        }
+      ],
+      "description": "If this use case uses generative AI or a large language model (LLM), is any AI-generated output, or content based on it, shared outside ? "
+    },
+    {
+      "name": "AI Criticality Level",
+      "datatype": "Dropdown::SingleSelect",
+      "constraint": {
+        "constraintType": "LIST_OF_VALUES",
+        "enums": [
+          {
+            "code": "Level 1 - Low",
+            "customizable": true,
+            "label": "Level 1 - Low"
+          },
+          {
+            "code": "Level 2 - Mid",
+            "customizable": true,
+            "label": "Level 2 - Mid"
+          },
+          {
+            "code": "Level 3 - High",
+            "customizable": true,
+            "label": "Level 3 - High"
+          }
+        ],
+        "values": null
+      },
+      "defaultValues": [],
+      "placeholderText": "AI criticality level from the two-track risk scoring (more-restrictive of Track A / Track B).",
+      "multivalued": false,
+      "mandatory": false,
+      "searchable": true,
+      "metric": false,
+      "assetTypes": [
+        {
+          "className": "com.infa.ccgf.models.AIGovernance.UseCase",
+          "conditions": []
+        },
+        {
+          "className": "com.infa.ccgf.models.AIModel.AISystem",
+          "conditions": []
+        }
+      ],
+      "description": "AI criticality level from the two-track risk scoring (more-restrictive of Track A / Track B)."
+    },
+    {
+      "name": "AI_Risk_Tier",
+      "datatype": "Dropdown::SingleSelect",
+      "constraint": {
+        "constraintType": "LIST_OF_VALUES",
+        "enums": [
+          {
+            "code": "Tier 1",
+            "customizable": true,
+            "label": "Tier 1"
+          },
+          {
+            "code": "Tier 2",
+            "customizable": true,
+            "label": "Tier 2"
+          },
+          {
+            "code": "Tier 3",
+            "customizable": true,
+            "label": "Tier 3"
+          }
+        ],
+        "values": null
+      },
+      "defaultValues": [],
+      "placeholderText": "Control profile tier from the Classification Matrix (Regulatory Applicability x AI Criticality).",
+      "multivalued": false,
+      "mandatory": false,
+      "searchable": true,
+      "metric": false,
+      "assetTypes": [
+        {
+          "className": "com.infa.ccgf.models.AIGovernance.UseCase",
+          "conditions": []
+        },
+        {
+          "className": "com.infa.ccgf.models.AIModel.AISystem",
+          "conditions": []
+        }
+      ],
+      "description": "Control profile tier from the Classification Matrix (Regulatory Applicability x AI Criticality)."
+    },
+    {
+      "name": "Business Criticality",
+      "datatype": "Dropdown::SingleSelect",
+      "constraint": {
+        "constraintType": "LIST_OF_VALUES",
+        "enums": [
+          {
+            "code": "Low",
+            "customizable": true,
+            "label": "Low"
+          },
+          {
+            "code": "Medium",
+            "customizable": true,
+            "label": "Medium"
+          },
+          {
+            "code": "High",
+            "customizable": true,
+            "label": "High"
+          },
+          {
+            "code": "Critical",
+            "customizable": true,
+            "label": "Critical"
+          }
+        ],
+        "values": null
+      },
+      "defaultValues": [],
+      "placeholderText": "Business criticality of the AI use case to operations.",
+      "multivalued": false,
+      "mandatory": false,
+      "searchable": true,
+      "metric": false,
+      "assetTypes": [
+        {
+          "className": "com.infa.ccgf.models.AIGovernance.UseCase",
+          "conditions": []
+        }
+      ],
+      "description": "Business criticality of the AI use case to operations."
+    },
+    {
+      "name": "ICT_Criticality",
+      "datatype": "Dropdown::SingleSelect",
+      "constraint": {
+        "constraintType": "LIST_OF_VALUES",
+        "enums": [
+          {
+            "code": "Critical",
+            "customizable": true,
+            "label": "Critical"
+          },
+          {
+            "code": "Important",
+            "customizable": true,
+            "label": "Important"
+          },
+          {
+            "code": "Standard",
+            "customizable": true,
+            "label": "Standard"
+          }
+        ],
+        "values": null
+      },
+      "defaultValues": [],
+      "placeholderText": "DORA ICT criticality (drives DORA workflow routing).",
+      "multivalued": false,
+      "mandatory": false,
+      "searchable": true,
+      "metric": false,
+      "assetTypes": [
+        {
+          "className": "com.infa.ccgf.models.AIGovernance.UseCase",
+          "conditions": []
+        },
+        {
+          "className": "com.infa.ccgf.models.AIModel.AISystem",
+          "conditions": []
+        }
+      ],
+      "description": "DORA ICT criticality (drives DORA workflow routing)."
+    },
+    {
+      "name": "DQ_Severity",
+      "datatype": "Dropdown::SingleSelect",
+      "constraint": {
+        "constraintType": "LIST_OF_VALUES",
+        "enums": [
+          {
+            "code": "Critical",
+            "customizable": true,
+            "label": "Critical"
+          },
+          {
+            "code": "High",
+            "customizable": true,
+            "label": "High"
+          },
+          {
+            "code": "Medium",
+            "customizable": true,
+            "label": "Medium"
+          },
+          {
+            "code": "Low",
+            "customizable": true,
+            "label": "Low"
+          }
+        ],
+        "values": null
+      },
+      "defaultValues": [],
+      "placeholderText": "Data-quality exception severity (drives DQ remediation routing).",
+      "multivalued": false,
+      "mandatory": false,
+      "searchable": true,
+      "metric": false,
+      "assetTypes": [
+        {
+          "className": "com.infa.ccgf.models.AIGovernance.UseCase",
+          "conditions": []
+        },
+        {
+          "className": "com.infa.ccgf.models.AIModel.AISystem",
+          "conditions": []
+        }
+      ],
+      "description": "Data-quality exception severity (drives DQ remediation routing)."
+    },
+    {
+      "name": "EU_AI_Act_Risk",
+      "datatype": "Dropdown::SingleSelect",
+      "constraint": {
+        "constraintType": "LIST_OF_VALUES",
+        "enums": [
+          {
+            "code": "Prohibited",
+            "customizable": true,
+            "label": "Prohibited"
+          },
+          {
+            "code": "High",
+            "customizable": true,
+            "label": "High"
+          },
+          {
+            "code": "Limited",
+            "customizable": true,
+            "label": "Limited"
+          },
+          {
+            "code": "Minimal",
+            "customizable": true,
+            "label": "Minimal"
+          }
+        ],
+        "values": null
+      },
+      "defaultValues": [],
+      "placeholderText": "EU AI Act risk category of the AI system (drives EU AI Act workflow routing).",
+      "multivalued": false,
+      "mandatory": false,
+      "searchable": true,
+      "metric": false,
+      "assetTypes": [
+        {
+          "className": "com.infa.ccgf.models.AIGovernance.UseCase",
+          "conditions": []
+        },
+        {
+          "className": "com.infa.ccgf.models.AIModel.AISystem",
+          "conditions": []
+        }
+      ],
+      "description": "EU AI Act risk category of the AI system (drives EU AI Act workflow routing)."
+    },
+    {
+      "name": "EU AI Act Risk Category",
+      "datatype": "Dropdown::SingleSelect",
+      "constraint": {
+        "constraintType": "LIST_OF_VALUES",
+        "enums": [
+          {
+            "code": "Prohibited",
+            "customizable": true,
+            "label": "Prohibited"
+          },
+          {
+            "code": "High-risk",
+            "customizable": true,
+            "label": "High-risk"
+          },
+          {
+            "code": "Limited-risk (transparency)",
+            "customizable": true,
+            "label": "Limited-risk (transparency)"
+          },
+          {
+            "code": "Minimal-risk",
+            "customizable": true,
+            "label": "Minimal-risk"
+          }
+        ],
+        "values": null
+      },
+      "defaultValues": [],
+      "placeholderText": "EU AI Act risk classification (Art.5 prohibited / Annex III high-risk / Art.50 limited / minimal).",
+      "multivalued": false,
+      "mandatory": false,
+      "searchable": true,
+      "metric": false,
+      "assetTypes": [
+        {
+          "className": "com.infa.ccgf.models.AIGovernance.UseCase",
+          "conditions": []
+        },
+        {
+          "className": "com.infa.ccgf.models.AIModel.AISystem",
+          "conditions": []
+        }
+      ],
+      "description": "EU AI Act risk classification (Art.5 prohibited / Annex III high-risk / Art.50 limited / minimal)."
+    },
+    {
+      "name": "NIST AI RMF Risk Rating",
+      "datatype": "Dropdown::SingleSelect",
+      "constraint": {
+        "constraintType": "LIST_OF_VALUES",
+        "enums": [
+          {
+            "code": "Low",
+            "customizable": true,
+            "label": "Low"
+          },
+          {
+            "code": "Moderate",
+            "customizable": true,
+            "label": "Moderate"
+          },
+          {
+            "code": "High",
+            "customizable": true,
+            "label": "High"
+          },
+          {
+            "code": "Severe",
+            "customizable": true,
+            "label": "Severe"
+          }
+        ],
+        "values": null
+      },
+      "defaultValues": [],
+      "placeholderText": "Overall AI risk rating for this use case under the NIST AI RMF, derived by the 'AI Risk Classification — NIST AI RMF' CD",
+      "multivalued": false,
+      "mandatory": false,
+      "searchable": true,
+      "metric": false,
+      "assetTypes": [
+        {
+          "className": "com.infa.ccgf.models.AIGovernance.UseCase",
+          "conditions": []
+        },
+        {
+          "className": "com.infa.ccgf.models.AIModel.AISystem",
+          "conditions": []
+        }
+      ],
+      "description": "Overall AI risk rating for this use case under the NIST AI RMF, derived by the 'AI Risk Classification — NIST AI RMF' CD"
+    },
+    {
+      "name": "ISO 42001 AI Risk Level",
+      "datatype": "Dropdown::SingleSelect",
+      "constraint": {
+        "constraintType": "LIST_OF_VALUES",
+        "enums": [
+          {
+            "code": "Low",
+            "customizable": true,
+            "label": "Low"
+          },
+          {
+            "code": "Medium",
+            "customizable": true,
+            "label": "Medium"
+          },
+          {
+            "code": "High",
+            "customizable": true,
+            "label": "High"
+          },
+          {
+            "code": "Very High",
+            "customizable": true,
+            "label": "Very High"
+          }
+        ],
+        "values": null
+      },
+      "defaultValues": [],
+      "placeholderText": "AI risk level for this use case under ISO/IEC 42001 (AI management system), derived by the 'AI Risk Classification — ISO",
+      "multivalued": false,
+      "mandatory": false,
+      "searchable": true,
+      "metric": false,
+      "assetTypes": [
+        {
+          "className": "com.infa.ccgf.models.AIGovernance.UseCase",
+          "conditions": []
+        },
+        {
+          "className": "com.infa.ccgf.models.AIModel.AISystem",
+          "conditions": []
+        }
+      ],
+      "description": "AI risk level for this use case under ISO/IEC 42001 (AI management system), derived by the 'AI Risk Classification — ISO"
+    },
+    {
+      "name": "Applicable AI-Governance Frameworks",
+      "datatype": "Dropdown::MultiSelect",
+      "constraint": {
+        "constraintType": "LIST_OF_VALUES",
+        "enums": [
+          {
+            "code": "TRAICE",
+            "customizable": true,
+            "label": "TRAICE"
+          },
+          {
+            "code": "EU AI Act",
+            "customizable": true,
+            "label": "EU AI Act"
+          },
+          {
+            "code": "NIST AI RMF",
+            "customizable": true,
+            "label": "NIST AI RMF"
+          },
+          {
+            "code": "ISO/IEC 42001",
+            "customizable": true,
+            "label": "ISO/IEC 42001"
+          },
+          {
+            "code": "ISO/IEC 23894",
+            "customizable": true,
+            "label": "ISO/IEC 23894"
+          },
+          {
+            "code": "OECD AI Principles",
+            "customizable": true,
+            "label": "OECD AI Principles"
+          },
+          {
+            "code": "US Federal (OMB M-24-10)",
+            "customizable": true,
+            "label": "US Federal (OMB M-24-10)"
+          },
+          {
+            "code": "Canada AIDA",
+            "customizable": true,
+            "label": "Canada AIDA"
+          },
+          {
+            "code": "Workflow Demo",
+            "customizable": true,
+            "label": "Workflow Demo"
+          }
+        ],
+        "values": []
+      },
+      "defaultValues": [],
+      "placeholderText": "The AI-governance framework(s) this use case follows. Each selected framework's risk metrics are computed by its own 'AI",
+      "multivalued": true,
+      "mandatory": false,
+      "searchable": true,
+      "metric": false,
+      "assetTypes": [
+        {
+          "className": "com.infa.ccgf.models.AIGovernance.UseCase",
+          "conditions": []
+        },
+        {
+          "className": "com.infa.ccgf.models.AIModel.AISystem",
+          "conditions": []
+        }
+      ],
+      "description": "The AI-governance framework(s) this use case follows. Each selected framework's risk metrics are computed by its own 'AI"
+    },
+    {
+      "name": "Reasoning",
+      "datatype": "TextField::MultiLineRichText",
+      "constraint": {
+        "constraintType": null,
+        "enums": [],
+        "values": []
+      },
+      "defaultValues": [],
+      "placeholderText": "Classification rationale (rich text) — why the derived tier, traceable to the questionnaire.",
+      "multivalued": false,
+      "mandatory": false,
+      "searchable": true,
+      "metric": false,
+      "assetTypes": [
+        {
+          "className": "com.infa.ccgf.models.AIGovernance.UseCase",
+          "conditions": []
+        }
+      ],
+      "description": "Classification rationale (rich text) — why the derived tier, traceable to the questionnaire."
+    },
+    {
+      "name": "Regulatory Applicability Level",
+      "datatype": "Dropdown::SingleSelect",
+      "constraint": {
+        "constraintType": "LIST_OF_VALUES",
+        "enums": [
+          {
+            "code": "L0 - Non-regulated",
+            "customizable": true,
+            "label": "L0 - Non-regulated"
+          },
+          {
+            "code": "L1 - Limited",
+            "customizable": true,
+            "label": "L1 - Limited"
+          },
+          {
+            "code": "L2 - Elevated",
+            "customizable": true,
+            "label": "L2 - Elevated"
+          },
+          {
+            "code": "L3 - Critical",
+            "customizable": true,
+            "label": "L3 - Critical"
+          }
+        ],
+        "values": null
+      },
+      "defaultValues": [],
+      "placeholderText": "Highest regulatory applicability level for the AI use case / solution (per the AI Risk Management Standard).",
+      "multivalued": false,
+      "mandatory": false,
+      "searchable": true,
+      "metric": false,
+      "assetTypes": [
+        {
+          "className": "com.infa.ccgf.models.AIGovernance.UseCase",
+          "conditions": []
+        },
+        {
+          "className": "com.infa.ccgf.models.AIModel.AISystem",
+          "conditions": []
+        }
+      ],
+      "description": "Highest regulatory applicability level for the AI use case / solution (per the AI Risk Management Standard)."
+    },
+    {
+      "name": "GxP Relevant",
+      "datatype": "Boolean",
+      "constraint": {
+        "constraintType": null,
+        "enums": [],
+        "values": []
+      },
+      "defaultValues": [],
+      "placeholderText": "Whether the AI use case / solution is GxP-relevant (DQ owns GxP controls).",
+      "multivalued": false,
+      "mandatory": false,
+      "searchable": true,
+      "metric": false,
+      "assetTypes": [
+        {
+          "className": "com.infa.ccgf.models.AIGovernance.UseCase",
+          "conditions": []
+        },
+        {
+          "className": "com.infa.ccgf.models.AIModel.AISystem",
+          "conditions": []
+        }
+      ],
+      "description": "Whether the AI use case / solution is GxP-relevant (DQ owns GxP controls)."
+    },
+    {
+      "name": "Regulatory Domains",
+      "datatype": "Dropdown::MultiSelect",
+      "constraint": {
+        "constraintType": "LIST_OF_VALUES",
+        "enums": [
+          {
+            "code": "GxP",
+            "customizable": true,
+            "label": "GxP"
+          },
+          {
+            "code": "Privacy",
+            "customizable": true,
+            "label": "Privacy"
+          },
+          {
+            "code": "Workforce",
+            "customizable": true,
+            "label": "Workforce"
+          },
+          {
+            "code": "Financial",
+            "customizable": true,
+            "label": "Financial"
+          },
+          {
+            "code": "Commercial",
+            "customizable": true,
+            "label": "Commercial"
+          },
+          {
+            "code": "AI Reg",
+            "customizable": true,
+            "label": "AI Reg"
+          }
+        ],
+        "values": null
+      },
+      "defaultValues": [],
+      "placeholderText": "Regulatory domains triggered by the AI use case / solution.",
+      "multivalued": true,
+      "mandatory": false,
+      "searchable": true,
+      "metric": false,
+      "assetTypes": [
+        {
+          "className": "com.infa.ccgf.models.AIGovernance.UseCase",
+          "conditions": []
+        },
+        {
+          "className": "com.infa.ccgf.models.AIModel.AISystem",
+          "conditions": []
+        }
+      ],
+      "description": "Regulatory domains triggered by the AI use case / solution."
+    },
+    {
+      "name": "Data Classification",
+      "datatype": "Dropdown::SingleSelect",
+      "constraint": {
+        "constraintType": "LIST_OF_VALUES",
+        "enums": [
+          {
+            "code": "Public",
+            "customizable": true,
+            "label": "Public"
+          },
+          {
+            "code": "Internal",
+            "customizable": true,
+            "label": "Internal"
+          },
+          {
+            "code": "Confidential",
+            "customizable": true,
+            "label": "Confidential"
+          },
+          {
+            "code": "Restricted",
+            "customizable": true,
+            "label": "Restricted"
+          }
+        ],
+        "values": null
+      },
+      "defaultValues": [],
+      "placeholderText": "Highest data-sensitivity classification the AI use case processes.",
+      "multivalued": false,
+      "mandatory": false,
+      "searchable": true,
+      "metric": false,
+      "assetTypes": [
+        {
+          "className": "com.infa.ccgf.models.AIGovernance.UseCase",
+          "conditions": []
+        }
+      ],
+      "description": "Highest data-sensitivity classification the AI use case processes."
+    },
+    {
+      "name": "Contains_PII",
+      "datatype": "Boolean",
+      "constraint": {
+        "constraintType": null,
+        "enums": [],
+        "values": []
+      },
+      "defaultValues": [],
+      "placeholderText": "Whether the asset holds personal data (drives GDPR routing).",
+      "multivalued": false,
+      "mandatory": false,
+      "searchable": true,
+      "metric": false,
+      "assetTypes": [
+        {
+          "className": "com.infa.ccgf.models.AIGovernance.UseCase",
+          "conditions": []
+        },
+        {
+          "className": "com.infa.ccgf.models.AIModel.AISystem",
+          "conditions": []
+        }
+      ],
+      "description": "Whether the asset holds personal data (drives GDPR routing)."
+    },
+    {
+      "name": "Contains_PHI",
+      "datatype": "Boolean",
+      "constraint": {
+        "constraintType": null,
+        "enums": [],
+        "values": []
+      },
+      "defaultValues": [],
+      "placeholderText": "Whether the asset holds protected health information (drives HIPAA routing).",
+      "multivalued": false,
+      "mandatory": false,
+      "searchable": true,
+      "metric": false,
+      "assetTypes": [
+        {
+          "className": "com.infa.ccgf.models.AIGovernance.UseCase",
+          "conditions": []
+        },
+        {
+          "className": "com.infa.ccgf.models.AIModel.AISystem",
+          "conditions": []
+        }
+      ],
+      "description": "Whether the asset holds protected health information (drives HIPAA routing)."
+    },
+    {
+      "name": "Cardholder_Data",
+      "datatype": "Boolean",
+      "constraint": {
+        "constraintType": null,
+        "enums": [],
+        "values": []
+      },
+      "defaultValues": [],
+      "placeholderText": "Whether the asset holds cardholder data (drives PCI-DSS routing).",
+      "multivalued": false,
+      "mandatory": false,
+      "searchable": true,
+      "metric": false,
+      "assetTypes": [
+        {
+          "className": "com.infa.ccgf.models.AIGovernance.UseCase",
+          "conditions": []
+        },
+        {
+          "className": "com.infa.ccgf.models.AIModel.AISystem",
+          "conditions": []
+        }
+      ],
+      "description": "Whether the asset holds cardholder data (drives PCI-DSS routing)."
+    },
+    {
+      "name": "SOX_Relevant",
+      "datatype": "Boolean",
+      "constraint": {
+        "constraintType": null,
+        "enums": [],
+        "values": []
+      },
+      "defaultValues": [],
+      "placeholderText": "Whether the change is SOX-relevant (drives SOX routing).",
+      "multivalued": false,
+      "mandatory": false,
+      "searchable": true,
+      "metric": false,
+      "assetTypes": [
+        {
+          "className": "com.infa.ccgf.models.AIGovernance.UseCase",
+          "conditions": []
+        },
+        {
+          "className": "com.infa.ccgf.models.AIModel.AISystem",
+          "conditions": []
+        }
+      ],
+      "description": "Whether the change is SOX-relevant (drives SOX routing)."
+    },
+    {
+      "name": "Special-Category Data for Bias Detection",
+      "datatype": "Boolean",
+      "constraint": {
+        "constraintType": null,
+        "enums": [],
+        "values": []
+      },
+      "defaultValues": [],
+      "placeholderText": "Whether special categories of personal data are processed to detect and correct bias (Art. 4a Digital Omnibus / former A",
+      "multivalued": false,
+      "mandatory": false,
+      "searchable": true,
+      "metric": false,
+      "assetTypes": [
+        {
+          "className": "com.infa.ccgf.models.AIGovernance.UseCase",
+          "conditions": []
+        },
+        {
+          "className": "com.infa.ccgf.models.AIModel.AISystem",
+          "conditions": []
+        }
+      ],
+      "description": "Whether special categories of personal data are processed to detect and correct bias (Art. 4a Digital Omnibus / former A"
+    },
+    {
+      "name": "Special-Category Data Legal Basis",
+      "datatype": "Dropdown::SingleSelect",
+      "constraint": {
+        "constraintType": "LIST_OF_VALUES",
+        "enums": [
+          {
+            "code": "Art. 4a - strictly necessary for bias detection/correction",
+            "customizable": true,
+            "label": "Art. 4a - strictly necessary for bias detection/correction"
+          },
+          {
+            "code": "Explicit consent (GDPR Art. 9(2)(a))",
+            "customizable": true,
+            "label": "Explicit consent (GDPR Art. 9(2)(a))"
+          },
+          {
+            "code": "Substantial public interest (GDPR Art. 9(2)(g))",
+            "customizable": true,
+            "label": "Substantial public interest (GDPR Art. 9(2)(g))"
+          },
+          {
+            "code": "Scientific research (GDPR Art. 9(2)(j))",
+            "customizable": true,
+            "label": "Scientific research (GDPR Art. 9(2)(j))"
+          },
+          {
+            "code": "Other documented basis",
+            "customizable": true,
+            "label": "Other documented basis"
+          },
+          {
+            "code": "Not applicable",
+            "customizable": true,
+            "label": "Not applicable"
+          }
+        ],
+        "values": null
+      },
+      "defaultValues": [],
+      "placeholderText": "Legal basis relied on for processing special-category data for bias detection. Pair with 'Art 4a Necessity Justification",
+      "multivalued": false,
+      "mandatory": false,
+      "searchable": true,
+      "metric": false,
+      "assetTypes": [
+        {
+          "className": "com.infa.ccgf.models.AIGovernance.UseCase",
+          "conditions": []
+        },
+        {
+          "className": "com.infa.ccgf.models.AIModel.AISystem",
+          "conditions": []
+        }
+      ],
+      "description": "Legal basis relied on for processing special-category data for bias detection. Pair with 'Art 4a Necessity Justification"
+    },
+    {
+      "name": "Art 4a Necessity Justification",
+      "datatype": "TextField::MultiLineRichText",
+      "constraint": {
+        "constraintType": null,
+        "enums": [],
+        "values": []
+      },
+      "defaultValues": [],
+      "placeholderText": "Why synthetic/anonymised data cannot achieve the bias check; basis for processing special-category data for bias detecti",
+      "multivalued": false,
+      "mandatory": false,
+      "searchable": true,
+      "metric": false,
+      "assetTypes": [
+        {
+          "className": "com.infa.ccgf.models.AIGovernance.UseCase",
+          "conditions": []
+        },
+        {
+          "className": "com.infa.ccgf.models.AIModel.AISystem",
+          "conditions": []
+        }
+      ],
+      "description": "Why synthetic/anonymised data cannot achieve the bias check; basis for processing special-category data for bias detecti"
+    },
+    {
+      "name": "Special-Category Data Safeguards",
+      "datatype": "TextField::MultiLineRichText",
+      "constraint": {
+        "constraintType": null,
+        "enums": [],
+        "values": []
+      },
+      "defaultValues": [],
+      "placeholderText": "Safeguards applied to special-category data used for bias detection: pseudonymisation, access controls, no onward transf",
+      "multivalued": false,
+      "mandatory": false,
+      "searchable": true,
+      "metric": false,
+      "assetTypes": [
+        {
+          "className": "com.infa.ccgf.models.AIGovernance.UseCase",
+          "conditions": []
+        },
+        {
+          "className": "com.infa.ccgf.models.AIModel.AISystem",
+          "conditions": []
+        }
+      ],
+      "description": "Safeguards applied to special-category data used for bias detection: pseudonymisation, access controls, no onward transf"
+    },
+    {
+      "name": "EU AI Act Market Status",
+      "datatype": "Dropdown::SingleSelect",
+      "constraint": {
+        "constraintType": "LIST_OF_VALUES",
+        "enums": [
+          {
+            "code": "Placed on EU market",
+            "customizable": true,
+            "label": "Placed on EU market"
+          },
+          {
+            "code": "Output used in EU",
+            "customizable": true,
+            "label": "Output used in EU"
+          },
+          {
+            "code": "Not placed or used in EU",
+            "customizable": true,
+            "label": "Not placed or used in EU"
+          },
+          {
+            "code": "Not yet determined",
+            "customizable": true,
+            "label": "Not yet determined"
+          }
+        ],
+        "values": null
+      },
+      "defaultValues": [],
+      "placeholderText": "Whether the system is placed on the EU market or its output is used in the EU (Art. 2 scope); drives applicability of th",
+      "multivalued": false,
+      "mandatory": false,
+      "searchable": true,
+      "metric": false,
+      "assetTypes": [
+        {
+          "className": "com.infa.ccgf.models.AIGovernance.UseCase",
+          "conditions": []
+        },
+        {
+          "className": "com.infa.ccgf.models.AIModel.AISystem",
+          "conditions": []
+        }
+      ],
+      "description": "Whether the system is placed on the EU market or its output is used in the EU (Art. 2 scope); drives applicability of th"
+    },
+    {
+      "name": "EU AI Act Role",
+      "datatype": "Dropdown::SingleSelect",
+      "constraint": {
+        "constraintType": "LIST_OF_VALUES",
+        "enums": [
+          {
+            "code": "Provider",
+            "customizable": true,
+            "label": "Provider"
+          },
+          {
+            "code": "Deployer",
+            "customizable": true,
+            "label": "Deployer"
+          },
+          {
+            "code": "Importer",
+            "customizable": true,
+            "label": "Importer"
+          },
+          {
+            "code": "Distributor",
+            "customizable": true,
+            "label": "Distributor"
+          },
+          {
+            "code": "Product manufacturer",
+            "customizable": true,
+            "label": "Product manufacturer"
+          }
+        ],
+        "values": null
+      },
+      "defaultValues": [],
+      "placeholderText": "Organisation's role under the EU AI Act for this system.",
+      "multivalued": false,
+      "mandatory": false,
+      "searchable": true,
+      "metric": false,
+      "assetTypes": [
+        {
+          "className": "com.infa.ccgf.models.AIGovernance.UseCase",
+          "conditions": []
+        },
+        {
+          "className": "com.infa.ccgf.models.AIModel.AISystem",
+          "conditions": []
+        }
+      ],
+      "description": "Organisation's role under the EU AI Act for this system."
+    },
+    {
+      "name": "EU AI Act Annex III Area",
+      "datatype": "Dropdown::MultiSelect",
+      "constraint": {
+        "constraintType": "LIST_OF_VALUES",
+        "enums": [
+          {
+            "code": "Biometrics",
+            "customizable": true,
+            "label": "Biometrics"
+          },
+          {
+            "code": "Critical infrastructure",
+            "customizable": true,
+            "label": "Critical infrastructure"
+          },
+          {
+            "code": "Education & vocational training",
+            "customizable": true,
+            "label": "Education & vocational training"
+          },
+          {
+            "code": "Employment & worker management",
+            "customizable": true,
+            "label": "Employment & worker management"
+          },
+          {
+            "code": "Essential private & public services",
+            "customizable": true,
+            "label": "Essential private & public services"
+          },
+          {
+            "code": "Law enforcement",
+            "customizable": true,
+            "label": "Law enforcement"
+          },
+          {
+            "code": "Migration, asylum & border control",
+            "customizable": true,
+            "label": "Migration, asylum & border control"
+          },
+          {
+            "code": "Administration of justice & democratic processes",
+            "customizable": true,
+            "label": "Administration of justice & democratic processes"
+          },
+          {
+            "code": "Not applicable",
+            "customizable": true,
+            "label": "Not applicable"
+          }
+        ],
+        "values": null
+      },
+      "defaultValues": [],
+      "placeholderText": "Annex III high-risk use-case area(s) the system falls under.",
+      "multivalued": true,
+      "mandatory": false,
+      "searchable": true,
+      "metric": false,
+      "assetTypes": [
+        {
+          "className": "com.infa.ccgf.models.AIGovernance.UseCase",
+          "conditions": []
+        },
+        {
+          "className": "com.infa.ccgf.models.AIModel.AISystem",
+          "conditions": []
+        }
+      ],
+      "description": "Annex III high-risk use-case area(s) the system falls under."
+    },
+    {
+      "name": "EU AI Act Conformity Status",
+      "datatype": "Dropdown::SingleSelect",
+      "constraint": {
+        "constraintType": "LIST_OF_VALUES",
+        "enums": [
+          {
+            "code": "Not started",
+            "customizable": true,
+            "label": "Not started"
+          },
+          {
+            "code": "Risk assessment in progress",
+            "customizable": true,
+            "label": "Risk assessment in progress"
+          },
+          {
+            "code": "Conformity assessment done",
+            "customizable": true,
+            "label": "Conformity assessment done"
+          },
+          {
+            "code": "CE-marked",
+            "customizable": true,
+            "label": "CE-marked"
+          },
+          {
+            "code": "Registered in EU database",
+            "customizable": true,
+            "label": "Registered in EU database"
+          }
+        ],
+        "values": null
+      },
+      "defaultValues": [],
+      "placeholderText": "Progress through the EU AI Act conformity lifecycle.",
+      "multivalued": false,
+      "mandatory": false,
+      "searchable": true,
+      "metric": false,
+      "assetTypes": [
+        {
+          "className": "com.infa.ccgf.models.AIGovernance.UseCase",
+          "conditions": []
+        },
+        {
+          "className": "com.infa.ccgf.models.AIModel.AISystem",
+          "conditions": []
+        }
+      ],
+      "description": "Progress through the EU AI Act conformity lifecycle."
+    },
+    {
+      "name": "Fundamental Rights Impact Assessment",
+      "datatype": "Dropdown::SingleSelect",
+      "constraint": {
+        "constraintType": "LIST_OF_VALUES",
+        "enums": [
+          {
+            "code": "Not required",
+            "customizable": true,
+            "label": "Not required"
+          },
+          {
+            "code": "Required - not started",
+            "customizable": true,
+            "label": "Required - not started"
+          },
+          {
+            "code": "In progress",
+            "customizable": true,
+            "label": "In progress"
+          },
+          {
+            "code": "Completed",
+            "customizable": true,
+            "label": "Completed"
+          }
+        ],
+        "values": null
+      },
+      "defaultValues": [],
+      "placeholderText": "FRIA status (Art.27) for high-risk deployments.",
+      "multivalued": false,
+      "mandatory": false,
+      "searchable": true,
+      "metric": false,
+      "assetTypes": [
+        {
+          "className": "com.infa.ccgf.models.AIGovernance.UseCase",
+          "conditions": []
+        },
+        {
+          "className": "com.infa.ccgf.models.AIModel.AISystem",
+          "conditions": []
+        }
+      ],
+      "description": "FRIA status (Art.27) for high-risk deployments."
+    },
+    {
+      "name": "EU AI Act Transparency Obligation",
+      "datatype": "Boolean",
+      "constraint": {
+        "constraintType": null,
+        "enums": [],
+        "values": []
+      },
+      "defaultValues": [],
+      "placeholderText": "Whether Art.50 transparency obligations apply (users informed they interact with AI / content is AI-generated).",
+      "multivalued": false,
+      "mandatory": false,
+      "searchable": true,
+      "metric": false,
+      "assetTypes": [
+        {
+          "className": "com.infa.ccgf.models.AIGovernance.UseCase",
+          "conditions": []
+        },
+        {
+          "className": "com.infa.ccgf.models.AIModel.AISystem",
+          "conditions": []
+        }
+      ],
+      "description": "Whether Art.50 transparency obligations apply (users informed they interact with AI / content is AI-generated)."
+    },
+    {
+      "name": "SME/SMC Simplified Form",
+      "datatype": "Boolean",
+      "constraint": {
+        "constraintType": null,
+        "enums": [],
+        "values": []
+      },
+      "defaultValues": [],
+      "placeholderText": "Use the SME/Small Mid-Cap simplified Annex IV form (Rec. 2025/1099). [G5]",
+      "multivalued": false,
+      "mandatory": false,
+      "searchable": true,
+      "metric": false,
+      "assetTypes": [
+        {
+          "className": "com.infa.ccgf.models.AIGovernance.UseCase",
+          "conditions": []
+        },
+        {
+          "className": "com.infa.ccgf.models.AIModel.AISystem",
+          "conditions": []
+        }
+      ],
+      "description": "Use the SME/Small Mid-Cap simplified Annex IV form (Rec. 2025/1099). [G5]"
+    },
+    {
+      "name": "Substantial Modification Screen",
+      "datatype": "Dropdown::SingleSelect",
+      "constraint": {
+        "constraintType": "LIST_OF_VALUES",
+        "enums": [
+          {
+            "code": "No change",
+            "customizable": true,
+            "label": "No change"
+          },
+          {
+            "code": "Rebranded under our name",
+            "customizable": true,
+            "label": "Rebranded under our name"
+          },
+          {
+            "code": "Intended purpose changed",
+            "customizable": true,
+            "label": "Intended purpose changed"
+          },
+          {
+            "code": "Substantially modified / fine-tuned",
+            "customizable": true,
+            "label": "Substantially modified / fine-tuned"
+          }
+        ],
+        "values": null
+      },
+      "defaultValues": [],
+      "placeholderText": "Art.25 value-chain screen; any non-'No change' flips Role Deployer->Provider. [G14]",
+      "multivalued": false,
+      "mandatory": false,
+      "searchable": true,
+      "metric": false,
+      "assetTypes": [
+        {
+          "className": "com.infa.ccgf.models.AIGovernance.UseCase",
+          "conditions": []
+        },
+        {
+          "className": "com.infa.ccgf.models.AIModel.AISystem",
+          "conditions": []
+        }
+      ],
+      "description": "Art.25 value-chain screen; any non-'No change' flips Role Deployer->Provider. [G14]"
+    },
+    {
+      "name": "CE Marking Confirmed",
+      "datatype": "Boolean",
+      "constraint": {
+        "constraintType": null,
+        "enums": [],
+        "values": []
+      },
+      "defaultValues": [],
+      "placeholderText": "CE marking affixed for the high-risk system (Art.48). [G6]",
+      "multivalued": false,
+      "mandatory": false,
+      "searchable": true,
+      "metric": false,
+      "assetTypes": [
+        {
+          "className": "com.infa.ccgf.models.AIGovernance.UseCase",
+          "conditions": []
+        },
+        {
+          "className": "com.infa.ccgf.models.AIModel.AISystem",
+          "conditions": []
+        }
+      ],
+      "description": "CE marking affixed for the high-risk system (Art.48). [G6]"
+    },
+    {
+      "name": "Signed DoC Status",
+      "datatype": "Dropdown::SingleSelect",
+      "constraint": {
+        "constraintType": "LIST_OF_VALUES",
+        "enums": [
+          {
+            "code": "Not started",
+            "customizable": true,
+            "label": "Not started"
+          },
+          {
+            "code": "Drafted",
+            "customizable": true,
+            "label": "Drafted"
+          },
+          {
+            "code": "Signed",
+            "customizable": true,
+            "label": "Signed"
+          }
+        ],
+        "values": null
+      },
+      "defaultValues": [],
+      "placeholderText": "EU Declaration of Conformity status (Art.47). [G6]",
+      "multivalued": false,
+      "mandatory": false,
+      "searchable": true,
+      "metric": false,
+      "assetTypes": [
+        {
+          "className": "com.infa.ccgf.models.AIGovernance.UseCase",
+          "conditions": []
+        },
+        {
+          "className": "com.infa.ccgf.models.AIModel.AISystem",
+          "conditions": []
+        }
+      ],
+      "description": "EU Declaration of Conformity status (Art.47). [G6]"
+    },
+    {
+      "name": "EU Authorised Representative",
+      "datatype": "TextField::MultiLineRichText",
+      "constraint": {
+        "constraintType": null,
+        "enums": [],
+        "values": []
+      },
+      "defaultValues": [],
+      "placeholderText": "Name, address and contact of the EU authorised representative (Art. 22 high-risk / Art. 54 GPAI); required when the prov",
+      "multivalued": false,
+      "mandatory": false,
+      "searchable": true,
+      "metric": false,
+      "assetTypes": [
+        {
+          "className": "com.infa.ccgf.models.AIGovernance.UseCase",
+          "conditions": []
+        },
+        {
+          "className": "com.infa.ccgf.models.AIModel.AISystem",
+          "conditions": []
+        }
+      ],
+      "description": "Name, address and contact of the EU authorised representative (Art. 22 high-risk / Art. 54 GPAI); required when the prov"
+    },
+    {
+      "name": "EU DB Registration ID",
+      "datatype": "TextField::MultiLineRichText",
+      "constraint": {
+        "constraintType": null,
+        "enums": [],
+        "values": []
+      },
+      "defaultValues": [],
+      "placeholderText": "EU central database registration ID (Art.49/71); simplified entry for Art.6(3) exemptions. [G4]",
+      "multivalued": false,
+      "mandatory": false,
+      "searchable": true,
+      "metric": false,
+      "assetTypes": [
+        {
+          "className": "com.infa.ccgf.models.AIGovernance.UseCase",
+          "conditions": []
+        },
+        {
+          "className": "com.infa.ccgf.models.AIModel.AISystem",
+          "conditions": []
+        }
+      ],
+      "description": "EU central database registration ID (Art.49/71); simplified entry for Art.6(3) exemptions. [G4]"
+    },
+    {
+      "name": "Notified Body Name",
+      "datatype": "TextField::MultiLineRichText",
+      "constraint": {
+        "constraintType": null,
+        "enums": [],
+        "values": []
+      },
+      "defaultValues": [],
+      "placeholderText": "Notified body that performed the third-party conformity assessment (Art. 43, Annex VII). [Audit gap A1]",
+      "multivalued": false,
+      "mandatory": false,
+      "searchable": true,
+      "metric": false,
+      "assetTypes": [
+        {
+          "className": "com.infa.ccgf.models.AIGovernance.UseCase",
+          "conditions": []
+        },
+        {
+          "className": "com.infa.ccgf.models.AIModel.AISystem",
+          "conditions": []
+        }
+      ],
+      "description": "Notified body that performed the third-party conformity assessment (Art. 43, Annex VII). [Audit gap A1]"
+    },
+    {
+      "name": "Notified Body ID",
+      "datatype": "TextField::MultiLineRichText",
+      "constraint": {
+        "constraintType": null,
+        "enums": [],
+        "values": []
+      },
+      "defaultValues": [],
+      "placeholderText": "Notified body identification number (NANDO / 4-digit EU number). [A1]",
+      "multivalued": false,
+      "mandatory": false,
+      "searchable": true,
+      "metric": false,
+      "assetTypes": [
+        {
+          "className": "com.infa.ccgf.models.AIGovernance.UseCase",
+          "conditions": []
+        },
+        {
+          "className": "com.infa.ccgf.models.AIModel.AISystem",
+          "conditions": []
+        }
+      ],
+      "description": "Notified body identification number (NANDO / 4-digit EU number). [A1]"
+    },
+    {
+      "name": "Notified Body Certificate No.",
+      "datatype": "TextField::MultiLineRichText",
+      "constraint": {
+        "constraintType": null,
+        "enums": [],
+        "values": []
+      },
+      "defaultValues": [],
+      "placeholderText": "EU technical documentation assessment certificate number issued by the notified body (Art. 44). [A1]",
+      "multivalued": false,
+      "mandatory": false,
+      "searchable": true,
+      "metric": false,
+      "assetTypes": [
+        {
+          "className": "com.infa.ccgf.models.AIGovernance.UseCase",
+          "conditions": []
+        },
+        {
+          "className": "com.infa.ccgf.models.AIModel.AISystem",
+          "conditions": []
+        }
+      ],
+      "description": "EU technical documentation assessment certificate number issued by the notified body (Art. 44). [A1]"
+    },
+    {
+      "name": "Annex IV Dossier Status",
+      "datatype": "Dropdown::SingleSelect",
+      "constraint": {
+        "constraintType": "LIST_OF_VALUES",
+        "enums": [
+          {
+            "code": "Not started",
+            "customizable": true,
+            "label": "Not started"
+          },
+          {
+            "code": "In progress",
+            "customizable": true,
+            "label": "In progress"
+          },
+          {
+            "code": "Complete",
+            "customizable": true,
+            "label": "Complete"
+          }
+        ],
+        "values": null
+      },
+      "defaultValues": [],
+      "placeholderText": "Annex IV technical documentation status (Art.11). [G5]",
+      "multivalued": false,
+      "mandatory": false,
+      "searchable": true,
+      "metric": false,
+      "assetTypes": [
+        {
+          "className": "com.infa.ccgf.models.AIGovernance.UseCase",
+          "conditions": []
+        },
+        {
+          "className": "com.infa.ccgf.models.AIModel.AISystem",
+          "conditions": []
+        }
+      ],
+      "description": "Annex IV technical documentation status (Art.11). [G5]"
+    },
+    {
+      "name": "GPAI Model",
+      "datatype": "Boolean",
+      "constraint": {
+        "constraintType": null,
+        "enums": [],
+        "values": []
+      },
+      "defaultValues": [],
+      "placeholderText": "Whether this is / uses a general-purpose AI (foundation) model under the EU AI Act.",
+      "multivalued": false,
+      "mandatory": false,
+      "searchable": true,
+      "metric": false,
+      "assetTypes": [
+        {
+          "className": "com.infa.ccgf.models.AIGovernance.UseCase",
+          "conditions": []
+        },
+        {
+          "className": "com.infa.ccgf.models.AIModel.AISystem",
+          "conditions": []
+        }
+      ],
+      "description": "Whether this is / uses a general-purpose AI (foundation) model under the EU AI Act."
+    },
+    {
+      "name": "GPAI Systemic Risk",
+      "datatype": "Boolean",
+      "constraint": {
+        "constraintType": null,
+        "enums": [],
+        "values": []
+      },
+      "defaultValues": [],
+      "placeholderText": "Whether the GPAI model presents systemic risk (e.g. >10^25 FLOPs training compute).",
+      "multivalued": false,
+      "mandatory": false,
+      "searchable": true,
+      "metric": false,
+      "assetTypes": [
+        {
+          "className": "com.infa.ccgf.models.AIGovernance.UseCase",
+          "conditions": []
+        },
+        {
+          "className": "com.infa.ccgf.models.AIModel.AISystem",
+          "conditions": []
+        }
+      ],
+      "description": "Whether the GPAI model presents systemic risk (e.g. >10^25 FLOPs training compute)."
+    },
+    {
+      "name": "GPAI Code of Practice Status",
+      "datatype": "Dropdown::SingleSelect",
+      "constraint": {
+        "constraintType": "LIST_OF_VALUES",
+        "enums": [
+          {
+            "code": "Signatory",
+            "customizable": true,
+            "label": "Signatory"
+          },
+          {
+            "code": "Adherent",
+            "customizable": true,
+            "label": "Adherent"
+          },
+          {
+            "code": "Non-adherent",
+            "customizable": true,
+            "label": "Non-adherent"
+          },
+          {
+            "code": "Not applicable",
+            "customizable": true,
+            "label": "Not applicable"
+          }
+        ],
+        "values": null
+      },
+      "defaultValues": [],
+      "placeholderText": "GPAI Code of Practice adherence (Art.56) — presumption of compliance. [G12]",
+      "multivalued": false,
+      "mandatory": false,
+      "searchable": true,
+      "metric": false,
+      "assetTypes": [
+        {
+          "className": "com.infa.ccgf.models.AIGovernance.UseCase",
+          "conditions": []
+        },
+        {
+          "className": "com.infa.ccgf.models.AIModel.AISystem",
+          "conditions": []
+        }
+      ],
+      "description": "GPAI Code of Practice adherence (Art.56) — presumption of compliance. [G12]"
+    },
+    {
+      "name": "GPAI Copyright Policy Link",
+      "datatype": "TextField::MultiLineRichText",
+      "constraint": {
+        "constraintType": null,
+        "enums": [],
+        "values": []
+      },
+      "defaultValues": [],
+      "placeholderText": "EU copyright-compliance policy incl. TDM opt-outs (Art.53). [G10]",
+      "multivalued": false,
+      "mandatory": false,
+      "searchable": true,
+      "metric": false,
+      "assetTypes": [
+        {
+          "className": "com.infa.ccgf.models.AIGovernance.UseCase",
+          "conditions": []
+        },
+        {
+          "className": "com.infa.ccgf.models.AIModel.AISystem",
+          "conditions": []
+        }
+      ],
+      "description": "EU copyright-compliance policy incl. TDM opt-outs (Art.53). [G10]"
+    },
+    {
+      "name": "GPAI Training-Data Summary URL",
+      "datatype": "TextField::MultiLineRichText",
+      "constraint": {
+        "constraintType": null,
+        "enums": [],
+        "values": []
+      },
+      "defaultValues": [],
+      "placeholderText": "Public training-data summary using the EU AI Office template (Art.53(1)(d)). [G10]",
+      "multivalued": false,
+      "mandatory": false,
+      "searchable": true,
+      "metric": false,
+      "assetTypes": [
+        {
+          "className": "com.infa.ccgf.models.AIGovernance.UseCase",
+          "conditions": []
+        },
+        {
+          "className": "com.infa.ccgf.models.AIModel.AISystem",
+          "conditions": []
+        }
+      ],
+      "description": "Public training-data summary using the EU AI Office template (Art.53(1)(d)). [G10]"
+    },
+    {
+      "name": "Document Links",
+      "datatype": "TextField::MultiLineRichText",
+      "constraint": {
+        "constraintType": null,
+        "enums": [],
+        "values": []
+      },
+      "defaultValues": [],
+      "placeholderText": "Provide links to compliance documents",
+      "multivalued": false,
+      "mandatory": false,
+      "searchable": true,
+      "metric": false,
+      "assetTypes": [
+        {
+          "className": "com.infa.ccgf.models.governance.Regulation",
+          "conditions": []
+        },
+        {
+          "className": "com.infa.ccgf.models.governance.Project",
+          "conditions": []
+        },
+        {
+          "className": "com.infa.ccgf.models.governance.Policy",
+          "conditions": []
+        },
+        {
+          "className": "com.infa.ccgf.models.AIGovernance.UseCase",
+          "conditions": []
+        }
+      ],
+      "description": "Provide links to compliance documents"
+    },
+    {
+      "name": "Accuracy Acceptance Threshold",
+      "datatype": "TextField::MultiLineRichText",
+      "constraint": {
+        "constraintType": null,
+        "enums": [],
+        "values": []
+      },
+      "defaultValues": [],
+      "placeholderText": "Minimum accuracy value required for release/operation (Art. 15), numeric value only e.g. 92. [A4]",
+      "multivalued": false,
+      "mandatory": false,
+      "searchable": true,
+      "metric": false,
+      "assetTypes": [
+        {
+          "className": "com.infa.ccgf.models.AIGovernance.UseCase",
+          "conditions": []
+        },
+        {
+          "className": "com.infa.ccgf.models.AIModel.AISystem",
+          "conditions": []
+        }
+      ],
+      "description": "Minimum accuracy value required for release/operation (Art. 15), numeric value only e.g. 92. [A4]"
+    },
+    {
+      "name": "Accuracy Threshold Unit",
+      "datatype": "Dropdown::SingleSelect",
+      "constraint": {
+        "constraintType": "LIST_OF_VALUES",
+        "enums": [
+          {
+            "code": "%",
+            "customizable": true,
+            "label": "%"
+          },
+          {
+            "code": "Ratio (0-1)",
+            "customizable": true,
+            "label": "Ratio (0-1)"
+          },
+          {
+            "code": "F1 score",
+            "customizable": true,
+            "label": "F1 score"
+          },
+          {
+            "code": "AUC",
+            "customizable": true,
+            "label": "AUC"
+          },
+          {
+            "code": "Other",
+            "customizable": true,
+            "label": "Other"
+          }
+        ],
+        "values": null
+      },
+      "defaultValues": [],
+      "placeholderText": "Unit of the accuracy acceptance threshold. [A4]",
+      "multivalued": false,
+      "mandatory": false,
+      "searchable": true,
+      "metric": false,
+      "assetTypes": [
+        {
+          "className": "com.infa.ccgf.models.AIGovernance.UseCase",
+          "conditions": []
+        },
+        {
+          "className": "com.infa.ccgf.models.AIModel.AISystem",
+          "conditions": []
+        }
+      ],
+      "description": "Unit of the accuracy acceptance threshold. [A4]"
+    },
+    {
+      "name": "Bias Acceptance Threshold",
+      "datatype": "TextField::MultiLineRichText",
+      "constraint": {
+        "constraintType": null,
+        "enums": [],
+        "values": []
+      },
+      "defaultValues": [],
+      "placeholderText": "Maximum tolerated bias/disparity (Art. 10(2)(f), 15), numeric value only e.g. 0.8 for four-fifths rule. [A4]",
+      "multivalued": false,
+      "mandatory": false,
+      "searchable": true,
+      "metric": false,
+      "assetTypes": [
+        {
+          "className": "com.infa.ccgf.models.AIGovernance.UseCase",
+          "conditions": []
+        },
+        {
+          "className": "com.infa.ccgf.models.AIModel.AISystem",
+          "conditions": []
+        }
+      ],
+      "description": "Maximum tolerated bias/disparity (Art. 10(2)(f), 15), numeric value only e.g. 0.8 for four-fifths rule. [A4]"
+    },
+    {
+      "name": "Bias Threshold Unit",
+      "datatype": "Dropdown::SingleSelect",
+      "constraint": {
+        "constraintType": "LIST_OF_VALUES",
+        "enums": [
+          {
+            "code": "Disparate impact ratio",
+            "customizable": true,
+            "label": "Disparate impact ratio"
+          },
+          {
+            "code": "Demographic parity difference",
+            "customizable": true,
+            "label": "Demographic parity difference"
+          },
+          {
+            "code": "Equalised odds difference",
+            "customizable": true,
+            "label": "Equalised odds difference"
+          },
+          {
+            "code": "Percentage points",
+            "customizable": true,
+            "label": "Percentage points"
+          },
+          {
+            "code": "Other",
+            "customizable": true,
+            "label": "Other"
+          }
+        ],
+        "values": null
+      },
+      "defaultValues": [],
+      "placeholderText": "Metric/unit of the bias acceptance threshold. [A4]",
+      "multivalued": false,
+      "mandatory": false,
+      "searchable": true,
+      "metric": false,
+      "assetTypes": [
+        {
+          "className": "com.infa.ccgf.models.AIGovernance.UseCase",
+          "conditions": []
+        },
+        {
+          "className": "com.infa.ccgf.models.AIModel.AISystem",
+          "conditions": []
+        }
+      ],
+      "description": "Metric/unit of the bias acceptance threshold. [A4]"
+    },
+    {
+      "name": "Bias-Testing Data Status",
+      "datatype": "Dropdown::SingleSelect",
+      "constraint": {
+        "constraintType": "LIST_OF_VALUES",
+        "enums": [
+          {
+            "code": "Not used",
+            "customizable": true,
+            "label": "Not used"
+          },
+          {
+            "code": "Pseudonymised & isolated",
+            "customizable": true,
+            "label": "Pseudonymised & isolated"
+          },
+          {
+            "code": "Deleted post-test",
+            "customizable": true,
+            "label": "Deleted post-test"
+          },
+          {
+            "code": "Pending deletion",
+            "customizable": true,
+            "label": "Pending deletion"
+          }
+        ],
+        "values": null
+      },
+      "defaultValues": [],
+      "placeholderText": "Lifecycle of special-category bias-test data (Art.4a: pseudonymise, isolate, delete after). [G13]",
+      "multivalued": false,
+      "mandatory": false,
+      "searchable": true,
+      "metric": false,
+      "assetTypes": [
+        {
+          "className": "com.infa.ccgf.models.AIGovernance.UseCase",
+          "conditions": []
+        },
+        {
+          "className": "com.infa.ccgf.models.AIModel.AISystem",
+          "conditions": []
+        }
+      ],
+      "description": "Lifecycle of special-category bias-test data (Art.4a: pseudonymise, isolate, delete after). [G13]"
+    },
+    {
+      "name": "Drift Acceptance Threshold",
+      "datatype": "TextField::MultiLineRichText",
+      "constraint": {
+        "constraintType": null,
+        "enums": [],
+        "values": []
+      },
+      "defaultValues": [],
+      "placeholderText": "Maximum tolerated data/model drift before retraining or withdrawal (Art. 72), numeric value only e.g. 0.2. [A4]",
+      "multivalued": false,
+      "mandatory": false,
+      "searchable": true,
+      "metric": false,
+      "assetTypes": [
+        {
+          "className": "com.infa.ccgf.models.AIGovernance.UseCase",
+          "conditions": []
+        },
+        {
+          "className": "com.infa.ccgf.models.AIModel.AISystem",
+          "conditions": []
+        }
+      ],
+      "description": "Maximum tolerated data/model drift before retraining or withdrawal (Art. 72), numeric value only e.g. 0.2. [A4]"
+    },
+    {
+      "name": "Drift Threshold Unit",
+      "datatype": "Dropdown::SingleSelect",
+      "constraint": {
+        "constraintType": "LIST_OF_VALUES",
+        "enums": [
+          {
+            "code": "PSI",
+            "customizable": true,
+            "label": "PSI"
+          },
+          {
+            "code": "KS statistic",
+            "customizable": true,
+            "label": "KS statistic"
+          },
+          {
+            "code": "Jensen-Shannon distance",
+            "customizable": true,
+            "label": "Jensen-Shannon distance"
+          },
+          {
+            "code": "Percentage points",
+            "customizable": true,
+            "label": "Percentage points"
+          },
+          {
+            "code": "Other",
+            "customizable": true,
+            "label": "Other"
+          }
+        ],
+        "values": null
+      },
+      "defaultValues": [],
+      "placeholderText": "Metric/unit of the drift acceptance threshold. [A4]",
+      "multivalued": false,
+      "mandatory": false,
+      "searchable": true,
+      "metric": false,
+      "assetTypes": [
+        {
+          "className": "com.infa.ccgf.models.AIGovernance.UseCase",
+          "conditions": []
+        },
+        {
+          "className": "com.infa.ccgf.models.AIModel.AISystem",
+          "conditions": []
+        }
+      ],
+      "description": "Metric/unit of the drift acceptance threshold. [A4]"
+    },
+    {
+      "name": "Fairness Metrics Status",
+      "datatype": "Dropdown::SingleSelect",
+      "constraint": {
+        "constraintType": "LIST_OF_VALUES",
+        "enums": [
+          {
+            "code": "Not tested",
+            "customizable": true,
+            "label": "Not tested"
+          },
+          {
+            "code": "Tested - pass",
+            "customizable": true,
+            "label": "Tested - pass"
+          },
+          {
+            "code": "Tested - fail",
+            "customizable": true,
+            "label": "Tested - fail"
+          },
+          {
+            "code": "Ingested from MLOps",
+            "customizable": true,
+            "label": "Ingested from MLOps"
+          }
+        ],
+        "values": null
+      },
+      "defaultValues": [],
+      "placeholderText": "Algorithmic-fairness / robustness / adversarial test status; metrics ingested onto the AI Model (Art.10/15). [G7]",
+      "multivalued": false,
+      "mandatory": false,
+      "searchable": true,
+      "metric": false,
+      "assetTypes": [
+        {
+          "className": "com.infa.ccgf.models.AIGovernance.UseCase",
+          "conditions": []
+        },
+        {
+          "className": "com.infa.ccgf.models.AIModel.AISystem",
+          "conditions": []
+        }
+      ],
+      "description": "Algorithmic-fairness / robustness / adversarial test status; metrics ingested onto the AI Model (Art.10/15). [G7]"
+    },
+    {
+      "name": "PMM Review Cadence",
+      "datatype": "Dropdown::SingleSelect",
+      "constraint": {
+        "constraintType": "LIST_OF_VALUES",
+        "enums": [
+          {
+            "code": "Quarterly",
+            "customizable": true,
+            "label": "Quarterly"
+          },
+          {
+            "code": "Semi-annual",
+            "customizable": true,
+            "label": "Semi-annual"
+          },
+          {
+            "code": "Annual",
+            "customizable": true,
+            "label": "Annual"
+          }
+        ],
+        "values": null
+      },
+      "defaultValues": [],
+      "placeholderText": "Post-market monitoring review cadence (Art.72). [G11]",
+      "multivalued": false,
+      "mandatory": false,
+      "searchable": true,
+      "metric": false,
+      "assetTypes": [
+        {
+          "className": "com.infa.ccgf.models.AIGovernance.UseCase",
+          "conditions": []
+        },
+        {
+          "className": "com.infa.ccgf.models.AIModel.AISystem",
+          "conditions": []
+        }
+      ],
+      "description": "Post-market monitoring review cadence (Art.72). [G11]"
+    },
+    {
+      "name": "Log Retention Months",
+      "datatype": "Dropdown::SingleSelect",
+      "constraint": {
+        "constraintType": "LIST_OF_VALUES",
+        "enums": [
+          {
+            "code": "< 6",
+            "customizable": true,
+            "label": "< 6"
+          },
+          {
+            "code": "6",
+            "customizable": true,
+            "label": "6"
+          },
+          {
+            "code": "12",
+            "customizable": true,
+            "label": "12"
+          },
+          {
+            "code": "24",
+            "customizable": true,
+            "label": "24"
+          },
+          {
+            "code": "> 24",
+            "customizable": true,
+            "label": "> 24"
+          }
+        ],
+        "values": null
+      },
+      "defaultValues": [],
+      "placeholderText": "Retention period of the logs — deployers must keep >=6 months (Art.26(6)). [G3]",
+      "multivalued": false,
+      "mandatory": false,
+      "searchable": true,
+      "metric": false,
+      "assetTypes": [
+        {
+          "className": "com.infa.ccgf.models.AIGovernance.UseCase",
+          "conditions": []
+        },
+        {
+          "className": "com.infa.ccgf.models.AIModel.AISystem",
+          "conditions": []
+        }
+      ],
+      "description": "Retention period of the logs — deployers must keep >=6 months (Art.26(6)). [G3]"
+    },
+    {
+      "name": "Log Storage URI",
+      "datatype": "TextField::MultiLineRichText",
+      "constraint": {
+        "constraintType": null,
+        "enums": [],
+        "values": []
+      },
+      "defaultValues": [],
+      "placeholderText": "Location of the runtime inference logs (Art.12/26(6)); CDGC links, does not store raw logs. [G3]",
+      "multivalued": false,
+      "mandatory": false,
+      "searchable": true,
+      "metric": false,
+      "assetTypes": [
+        {
+          "className": "com.infa.ccgf.models.AIGovernance.UseCase",
+          "conditions": []
+        },
+        {
+          "className": "com.infa.ccgf.models.AIModel.AISystem",
+          "conditions": []
+        }
+      ],
+      "description": "Location of the runtime inference logs (Art.12/26(6)); CDGC links, does not store raw logs. [G3]"
+    },
+    {
+      "name": "Serious Incident Authority Ref",
+      "datatype": "TextField::MultiLineRichText",
+      "constraint": {
+        "constraintType": null,
+        "enums": [],
+        "values": []
+      },
+      "defaultValues": [],
+      "placeholderText": "Reference ID / receipt of the serious-incident notification submitted to the authority (Art.73). [G9]",
+      "multivalued": false,
+      "mandatory": false,
+      "searchable": true,
+      "metric": false,
+      "assetTypes": [
+        {
+          "className": "com.infa.ccgf.models.AIGovernance.UseCase",
+          "conditions": []
+        },
+        {
+          "className": "com.infa.ccgf.models.AIModel.AISystem",
+          "conditions": []
+        }
+      ],
+      "description": "Reference ID / receipt of the serious-incident notification submitted to the authority (Art.73). [G9]"
+    },
+    {
+      "name": "Serious Incident Severity",
+      "datatype": "Dropdown::SingleSelect",
+      "constraint": {
+        "constraintType": "LIST_OF_VALUES",
+        "enums": [
+          {
+            "code": "Critical infrastructure (2 days)",
+            "customizable": true,
+            "label": "Critical infrastructure (2 days)"
+          },
+          {
+            "code": "Fatality (10 days)",
+            "customizable": true,
+            "label": "Fatality (10 days)"
+          },
+          {
+            "code": "Other serious harm (15 days)",
+            "customizable": true,
+            "label": "Other serious harm (15 days)"
+          },
+          {
+            "code": "None",
+            "customizable": true,
+            "label": "None"
+          }
+        ],
+        "values": null
+      },
+      "defaultValues": [],
+      "placeholderText": "Art.73 / 55(1)(c) incident tier driving the authority-notification SLA. [G9]",
+      "multivalued": false,
+      "mandatory": false,
+      "searchable": true,
+      "metric": false,
+      "assetTypes": [
+        {
+          "className": "com.infa.ccgf.models.AIGovernance.UseCase",
+          "conditions": []
+        },
+        {
+          "className": "com.infa.ccgf.models.AIModel.AISystem",
+          "conditions": []
+        }
+      ],
+      "description": "Art.73 / 55(1)(c) incident tier driving the authority-notification SLA. [G9]"
+    },
+    {
+      "name": "AI Literacy Verified",
+      "datatype": "Dropdown::SingleSelect",
+      "constraint": {
+        "constraintType": "LIST_OF_VALUES",
+        "enums": [
+          {
+            "code": "Yes",
+            "customizable": true,
+            "label": "Yes"
+          },
+          {
+            "code": "In progress",
+            "customizable": true,
+            "label": "In progress"
+          },
+          {
+            "code": "No",
+            "customizable": true,
+            "label": "No"
+          },
+          {
+            "code": "Not applicable",
+            "customizable": true,
+            "label": "Not applicable"
+          }
+        ],
+        "values": null
+      },
+      "defaultValues": [],
+      "placeholderText": "Art.4 AI-literacy attestation for operators/users (amended 27 Jul 2026). [G2]",
+      "multivalued": false,
+      "mandatory": false,
+      "searchable": true,
+      "metric": false,
+      "assetTypes": [
+        {
+          "className": "com.infa.ccgf.models.AIGovernance.UseCase",
+          "conditions": []
+        }
+      ],
+      "description": "Art.4 AI-literacy attestation for operators/users (amended 27 Jul 2026). [G2]"
+    },
+    {
+      "name": "AI Literacy Curriculum Link",
+      "datatype": "TextField::MultiLineRichText",
+      "constraint": {
+        "constraintType": null,
+        "enums": [],
+        "values": []
+      },
+      "defaultValues": [],
+      "placeholderText": "Link to the role-based AI-literacy training curriculum (Art.4). [G2]",
+      "multivalued": false,
+      "mandatory": false,
+      "searchable": true,
+      "metric": false,
+      "assetTypes": [
+        {
+          "className": "com.infa.ccgf.models.AIGovernance.UseCase",
+          "conditions": []
+        }
+      ],
+      "description": "Link to the role-based AI-literacy training curriculum (Art.4). [G2]"
+    },
+    {
+      "name": "Complaint Redress Channel",
+      "datatype": "TextField::MultiLineRichText",
+      "constraint": {
+        "constraintType": null,
+        "enums": [],
+        "values": []
+      },
+      "defaultValues": [],
+      "placeholderText": "Channel and process through which affected persons can complain, contest a decision and obtain redress (Art. 27(1)(f), A",
+      "multivalued": false,
+      "mandatory": false,
+      "searchable": true,
+      "metric": false,
+      "assetTypes": [
+        {
+          "className": "com.infa.ccgf.models.AIGovernance.UseCase",
+          "conditions": []
+        },
+        {
+          "className": "com.infa.ccgf.models.AIModel.AISystem",
+          "conditions": []
+        }
+      ],
+      "description": "Channel and process through which affected persons can complain, contest a decision and obtain redress (Art. 27(1)(f), A"
+    }
+  ],
+  "warnings": []
+}

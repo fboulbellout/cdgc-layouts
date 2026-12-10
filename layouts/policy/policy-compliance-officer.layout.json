@@ -1,0 +1,202 @@
+{
+  "format": "cdgc-layout-export/1",
+  "exportedAt": "2026-12-10",
+  "source": {},
+  "layout": {
+    "name": "Policy - Compliance Officer",
+    "description": "Compliance view of a policy: type, effective period, internal or external, review dates, owners and related assets.",
+    "kind": "page",
+    "assetType": "com.infa.ccgf.models.governance.Policy",
+    "order": 1,
+    "audience": {
+      "all": true
+    },
+    "tabs": [
+      {
+        "id": "overview",
+        "blocks": [
+          {
+            "layout": "vertical-split-aab",
+            "columns": [
+              [
+                {
+                  "widget": "description-attribute",
+                  "title": "Description"
+                },
+                {
+                  "widget": "governance-asset-attributes",
+                  "title": "Details",
+                  "columns": 2,
+                  "attributes": [
+                    "core.externalId",
+                    "com.infa.ccgf.models.governance.Type",
+                    "com.infa.ccgf.models.governance.URL",
+                    "com.infa.ccgf.models.governance.effectiveDate",
+                    "com.infa.ccgf.models.governance.endDate",
+                    "com.infa.ccgf.models.governance.isInternal",
+                    "core.lastReviewDate",
+                    "core.nextReviewDate",
+                    "com.infa.ccgf.models.governance.Comments"
+                  ]
+                }
+              ],
+              [
+                {
+                  "widget": "stakeholders-mini",
+                  "title": "Owners"
+                },
+                {
+                  "widget": "relationships-mini-widget",
+                  "title": "Related assets",
+                  "options": {
+                    "showEmptyPanel": true,
+                    "showRelationshipMiniFilters": {
+                      "viewClassTypes": [],
+                      "viewAssociationTypes": [],
+                      "selectAllClassTypes": true
+                    }
+                  }
+                },
+                {
+                  "widget": "life-cycle-properties",
+                  "title": "Status"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "stakeholders",
+        "full": {
+          "widget": "stakeholders",
+          "title": "Stakeholders",
+          "options": {
+            "filterable": true,
+            "tableProps": {
+              "columnsOrder": [
+                "displayName",
+                "displayRoleName",
+                "displayEmail"
+              ],
+              "hiddenColumns": {
+                "userOrigin": true
+              },
+              "pageSize": 25,
+              "settings": {
+                "density": "cozy"
+              },
+              "showPreview": false,
+              "sortable": true,
+              "sortedColumns": {
+                "displayRoleName": "ascending"
+              }
+            }
+          }
+        }
+      },
+      {
+        "id": "relationships",
+        "full": {
+          "widget": "relationships",
+          "title": "",
+          "options": {
+            "defaultView": "graph",
+            "filterable": true,
+            "tableProps": {
+              "columnsOrder": [
+                "core.name",
+                "core.classType",
+                "path"
+              ],
+              "hiddenColumns": {
+                "core.location": true
+              },
+              "pageSize": 25,
+              "settings": {
+                "density": "cozy"
+              },
+              "showPreview": true,
+              "sortable": false
+            }
+          }
+        }
+      },
+      {
+        "id": "tickets",
+        "full": {
+          "widget": "tickets",
+          "title": "Tickets",
+          "options": {
+            "filterable": true,
+            "tableProps": {
+              "columnsOrder": [
+                "com.infa.ccgf.models.issueManagement.issueTitle",
+                "description",
+                "com.infa.ccgf.models.issueManagement.issueType",
+                "com.infa.ccgf.models.issueManagement.issueStatus",
+                "asset",
+                "currentTaskOwner"
+              ],
+              "hiddenColumns": {
+                "core.createdOn": true
+              },
+              "pageSize": 25,
+              "settings": {
+                "density": "cozy"
+              },
+              "showPreview": true,
+              "sortable": true,
+              "sortedColumns": {
+                "core.createdOn": "descending"
+              }
+            }
+          }
+        }
+      },
+      {
+        "id": "history",
+        "full": {
+          "widget": "history",
+          "title": "Audit History",
+          "options": {
+            "filterable": true,
+            "tableProps": {
+              "columnsOrder": [
+                "core.timeseries.timestamp",
+                "core.classTypes",
+                "core.changedatacapture.operation",
+                "core.changedatacapture.attributes",
+                "core.changedatacapture.previousAttributes",
+                "core.changedatacapture.contentModifiedBy"
+              ],
+              "hiddenColumns": {
+                "core.changedatacapture.fromObjectClassType": true,
+                "core.changedatacapture.objectClassType": true,
+                "core.changedatacapture.objectLocations": true,
+                "core.changedatacapture.toObjectClassType": true,
+                "core.changedatacapture.traceId": true,
+                "core.events.eventClassType": true
+              },
+              "pageSize": 25,
+              "settings": {
+                "density": "cozy"
+              },
+              "showPreview": false,
+              "sortable": true,
+              "sortedColumns": {
+                "core.timeseries.timestamp": "descending"
+              }
+            }
+          }
+        }
+      }
+    ],
+    "persona": {
+      "name": "Compliance Officer",
+      "goal": "Know which policies are in force and when they are reviewed"
+    }
+  },
+  "attributes": [],
+  "warnings": []
+}

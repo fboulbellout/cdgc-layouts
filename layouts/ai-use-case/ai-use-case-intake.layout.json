@@ -1,0 +1,419 @@
+{
+  "format": "cdgc-layout-export/1",
+  "exportedAt": "2026-12-10",
+  "source": {},
+  "layout": {
+    "name": "AI Use Case Intake",
+    "description": "",
+    "kind": "create",
+    "assetType": "com.infa.ccgf.models.AIGovernance.UseCase",
+    "order": 1,
+    "audience": {
+      "all": true
+    },
+    "tabs": [
+      {
+        "id": "create-page",
+        "name": "Create",
+        "sections": [
+          {
+            "widget": "create-page-attributes",
+            "title": "Use Case Overview",
+            "columns": 2,
+            "attributes": [
+              "core.name",
+              "Business Criticality",
+              "core.description",
+              "com.infa.ccgf.models.AIGovernance.Goals",
+              "com.infa.ccgf.models.AIGovernance.Benefits",
+              "com.infa.ccgf.models.AIGovernance.Budget",
+              "Regulatory Domains"
+            ]
+          },
+          {
+            "widget": "create-page-attributes",
+            "title": "Intake Questionnaire",
+            "columns": 2,
+            "attributes": [
+              "Q1.1-Which entity does AI apply to?",
+              "Q1.2-Which business function applies?",
+              "Q2.1-What problem does this solve?",
+              "Q2.2-Intended use: what will AI improve?",
+              "Q2.3-Is AI output shared externally?"
+            ]
+          },
+          {
+            "widget": "create-stakeholder-table",
+            "title": "Add All Relevant Stakeholders",
+            "options": {
+              "filterable": true,
+              "tableProps": {
+                "sortable": true,
+                "showPreview": false,
+                "sortedColumns": {
+                  "displayRoleName": "ascending"
+                },
+                "settings": {
+                  "density": "cozy"
+                },
+                "hiddenColumns": {
+                  "userOrigin": true
+                },
+                "columnsOrder": [
+                  "displayName",
+                  "displayRoleName",
+                  "inheritanceStatus",
+                  "userName",
+                  "displayEmail"
+                ],
+                "pageSize": 25
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "resourceType": ""
+  },
+  "attributes": [
+    {
+      "name": "Business Criticality",
+      "datatype": "Dropdown::SingleSelect",
+      "constraint": {
+        "constraintType": "LIST_OF_VALUES",
+        "enums": [
+          {
+            "code": "Low",
+            "customizable": true,
+            "label": "Low"
+          },
+          {
+            "code": "Medium",
+            "customizable": true,
+            "label": "Medium"
+          },
+          {
+            "code": "High",
+            "customizable": true,
+            "label": "High"
+          },
+          {
+            "code": "Critical",
+            "customizable": true,
+            "label": "Critical"
+          }
+        ],
+        "values": null
+      },
+      "defaultValues": [],
+      "placeholderText": "Business criticality of the AI use case to operations.",
+      "multivalued": false,
+      "mandatory": false,
+      "searchable": true,
+      "metric": false,
+      "assetTypes": [
+        {
+          "className": "com.infa.ccgf.models.AIGovernance.UseCase",
+          "conditions": []
+        }
+      ],
+      "description": "Business criticality of the AI use case to operations."
+    },
+    {
+      "name": "Regulatory Domains",
+      "datatype": "Dropdown::MultiSelect",
+      "constraint": {
+        "constraintType": "LIST_OF_VALUES",
+        "enums": [
+          {
+            "code": "GxP",
+            "customizable": true,
+            "label": "GxP"
+          },
+          {
+            "code": "Privacy",
+            "customizable": true,
+            "label": "Privacy"
+          },
+          {
+            "code": "Workforce",
+            "customizable": true,
+            "label": "Workforce"
+          },
+          {
+            "code": "Financial",
+            "customizable": true,
+            "label": "Financial"
+          },
+          {
+            "code": "Commercial",
+            "customizable": true,
+            "label": "Commercial"
+          },
+          {
+            "code": "AI Reg",
+            "customizable": true,
+            "label": "AI Reg"
+          }
+        ],
+        "values": null
+      },
+      "defaultValues": [],
+      "placeholderText": "Regulatory domains triggered by the AI use case / solution.",
+      "multivalued": true,
+      "mandatory": false,
+      "searchable": true,
+      "metric": false,
+      "assetTypes": [
+        {
+          "className": "com.infa.ccgf.models.AIGovernance.UseCase",
+          "conditions": []
+        },
+        {
+          "className": "com.infa.ccgf.models.AIModel.AISystem",
+          "conditions": []
+        }
+      ],
+      "description": "Regulatory domains triggered by the AI use case / solution."
+    },
+    {
+      "name": "Q1.1-Which entity does AI apply to?",
+      "datatype": "Dropdown::SingleSelect",
+      "constraint": {
+        "constraintType": "LIST_OF_VALUES",
+        "enums": [
+          {
+            "code": "FInance",
+            "customizable": true,
+            "label": "RetailCo FR entities"
+          },
+          {
+            "code": "HR",
+            "customizable": true,
+            "label": "RetailCo UK Ltd"
+          },
+          {
+            "code": "R&D",
+            "customizable": true,
+            "label": "RetailCo EU entities"
+          },
+          {
+            "code": "Marketing",
+            "customizable": true,
+            "label": "RetailCo North America"
+          },
+          {
+            "code": "Other",
+            "customizable": true,
+            "label": "Other"
+          }
+        ],
+        "values": []
+      },
+      "defaultValues": [
+        "FInance"
+      ],
+      "placeholderText": "What entity that this AI Use Case / Solution applies to?",
+      "multivalued": false,
+      "mandatory": false,
+      "searchable": true,
+      "metric": false,
+      "assetTypes": [
+        {
+          "className": "com.infa.ccgf.models.AIGovernance.UseCase",
+          "conditions": []
+        }
+      ],
+      "description": "What entity that this AI Use Case / Solution applies to?"
+    },
+    {
+      "name": "Q1.2-Which business function applies?",
+      "datatype": "Dropdown::SingleSelect",
+      "constraint": {
+        "constraintType": "LIST_OF_VALUES",
+        "enums": [
+          {
+            "code": "R&D",
+            "customizable": true,
+            "label": "R&D"
+          },
+          {
+            "code": "I&T",
+            "customizable": true,
+            "label": "I&T"
+          },
+          {
+            "code": "Operations",
+            "customizable": true,
+            "label": "Operations"
+          },
+          {
+            "code": "Finance",
+            "customizable": true,
+            "label": "Finance"
+          },
+          {
+            "code": "HR",
+            "customizable": true,
+            "label": "HR"
+          },
+          {
+            "code": "Legal",
+            "customizable": true,
+            "label": "Legal"
+          },
+          {
+            "code": "Strategy & Business Development",
+            "customizable": true,
+            "label": "Strategy & Business Development"
+          },
+          {
+            "code": "Corporate & External Affairs",
+            "customizable": true,
+            "label": "Corporate & External Affairs"
+          },
+          {
+            "code": "Enterprise Risk, Ethics and Compliance",
+            "customizable": true,
+            "label": "Enterprise Risk, Ethics and Compliance"
+          },
+          {
+            "code": "Enterprise Sustainability",
+            "customizable": true,
+            "label": "Enterprise Sustainability"
+          },
+          {
+            "code": "Facilities, Real Estate & Security",
+            "customizable": true,
+            "label": "Facilities, Real Estate & Security"
+          },
+          {
+            "code": "Procurement",
+            "customizable": true,
+            "label": "Procurement"
+          },
+          {
+            "code": "Other",
+            "customizable": true,
+            "label": "Other"
+          }
+        ],
+        "values": []
+      },
+      "defaultValues": [
+        "I&T"
+      ],
+      "placeholderText": "Which business function does the use case belong to?",
+      "multivalued": false,
+      "mandatory": false,
+      "searchable": true,
+      "metric": false,
+      "assetTypes": [
+        {
+          "className": "com.infa.ccgf.models.AIGovernance.UseCase",
+          "conditions": []
+        }
+      ],
+      "description": "Which business function does the use case belong to?"
+    },
+    {
+      "name": "Q2.1-What problem does this solve?",
+      "datatype": "TextField::MultiLineRichText",
+      "constraint": {
+        "constraintType": null,
+        "enums": [],
+        "values": []
+      },
+      "defaultValues": [
+        "<h3>Customer Support &amp; Operations</h3><ul><li><strong>Slow manual triage:</strong> \"Support agents spend ~12 minutes per ticket reading history, checking policies, and writing repetitive replies, creating a 14-hour first-response backlog.\"</li><li><strong>Inconsistent handoffs:</strong> \"Incoming requests are misrouted across teams ~20% of the time, causing delays and extra transfers.\"</li></ul><h3>Sales, Finance &amp; Back Office</h3><ul><li><strong>Repetitive data entry:</strong> \"Teams manually copy fields from PDFs and emails into the ERP, leading to ~6% keying errors and multi-day invoice delays.\"</li><li><strong>Fragmented lookup:</strong> \"Account managers waste time searching across wikis, decks, and CRM notes to answer basic RFP or policy questions.\"</li></ul><h3>Product, Engineering &amp; Risk</h3><ul><li><strong>Slow review cycles:</strong> \"Manual compliance and quality checks create a bottleneck before release, slowing turnaround on low-risk items.\"</li><li><strong>Missed patterns:</strong> \"High-volume logs and incident reports are reviewed reactively, so recurring issues are caught late.\"</li></ul>"
+      ],
+      "placeholderText": "What problem or inefficiency does this use case address?\"",
+      "multivalued": false,
+      "mandatory": false,
+      "searchable": true,
+      "metric": false,
+      "assetTypes": [
+        {
+          "className": "com.infa.ccgf.models.AIGovernance.UseCase",
+          "conditions": []
+        }
+      ],
+      "description": "What problem or inefficiency does this use case address?\""
+    },
+    {
+      "name": "Q2.2-Intended use: what will AI improve?",
+      "datatype": "TextField::MultiLineRichText",
+      "constraint": {
+        "constraintType": null,
+        "enums": [],
+        "values": []
+      },
+      "defaultValues": [
+        "<p>Examples - </p><p><br></p><h3>Store Operations &amp; Inventory</h3><ul><li><strong>Shelf availability:</strong> \"Enable store associates to spot low-stock and out-of-stock shelf gaps faster and trigger timely replenishment.\"</li><li><strong>Inventory forecasting:</strong> \"Improve demand forecasting accuracy across regional warehouses and stores to cut stockouts and overstock markdowns.\"</li></ul><h3>Customer Service &amp; E-Commerce</h3><ul><li><strong>Order &amp; return resolution:</strong> \"Enable faster resolution of WISMO (where is my order), return, and exchange inquiries with accurate policy guidance.\"</li><li><strong>Product discovery:</strong> \"Improve search relevance and personalized product recommendations across web and mobile storefronts.\"</li></ul><p><br></p>"
+      ],
+      "placeholderText": "",
+      "multivalued": false,
+      "mandatory": false,
+      "searchable": true,
+      "metric": false,
+      "assetTypes": [
+        {
+          "className": "com.infa.ccgf.models.AIGovernance.UseCase",
+          "conditions": []
+        }
+      ],
+      "description": ""
+    },
+    {
+      "name": "Q2.3-Is AI output shared externally?",
+      "datatype": "Dropdown::SingleSelect",
+      "constraint": {
+        "constraintType": "LIST_OF_VALUES",
+        "enums": [
+          {
+            "code": "No, output is used internally only",
+            "customizable": true,
+            "label": "No, output is used internally only"
+          },
+          {
+            "code": "Yes: partners, vendors",
+            "customizable": true,
+            "label": "Yes: partners, vendors"
+          },
+          {
+            "code": "Yes: regulators or authorities",
+            "customizable": true,
+            "label": "Yes: regulators or authorities"
+          },
+          {
+            "code": "Yes: customers or other related professionals",
+            "customizable": true,
+            "label": "Yes: customers or other related professionals"
+          },
+          {
+            "code": "Yes: the public (website, publications, social media)",
+            "customizable": true,
+            "label": "Yes: the public (website, publications, social media)"
+          }
+        ],
+        "values": []
+      },
+      "defaultValues": [
+        "No, output is used internally only"
+      ],
+      "placeholderText": "If this use case uses generative AI or a large language model (LLM), is any AI-generated output, or content based on it, shared outside ? ",
+      "multivalued": false,
+      "mandatory": false,
+      "searchable": true,
+      "metric": false,
+      "assetTypes": [
+        {
+          "className": "com.infa.ccgf.models.AIGovernance.UseCase",
+          "conditions": []
+        }
+      ],
+      "description": "If this use case uses generative AI or a large language model (LLM), is any AI-generated output, or content based on it, shared outside ? "
+    }
+  ],
+  "warnings": []
+}

@@ -1,0 +1,54 @@
+{
+  "ai-use-case-business-users": {
+    "persona": "Business User",
+    "use_case": "AI governance",
+    "industry": [
+      "Cross-industry"
+    ],
+    "audience": "Everyone",
+    "description": "Business-friendly AI Use Case page: overview, intake answers, risk tiers and regulatory flags, with owners and related assets.",
+    "exported_from_release": "Oct-26",
+    "path": "layouts/ai-use-case/ai-use-case-business-users.layout.json"
+  },
+  "ai-use-case-intake": {
+    "persona": "Use case requester",
+    "use_case": "AI governance intake",
+    "industry": [
+      "Cross-industry"
+    ],
+    "audience": "Everyone",
+    "description": "Guided create form for a new AI Use Case: overview, intake questionnaire and stakeholders in one page.",
+    "exported_from_release": "Oct-26",
+    "path": "layouts/ai-use-case/ai-use-case-intake.layout.json"
+  },
+  "business-term-business-user": {
+    "persona": "Business User",
+    "use_case": "Business glossary",
+    "industry": [
+      "Cross-industry"
+    ],
+    "audience": "Everyone",
+    "description": "Plain-language glossary term page: definition, examples, format, who owns it and related assets.",
+    "path": "layouts/business-term/business-term-business-user.layout.json"
+  },
+  "business-term-data-steward": {
+    "persona": "Data Steward",
+    "use_case": "Business glossary",
+    "industry": [
+      "Cross-industry"
+    ],
+    "audience": "Everyone",
+    "description": "Stewardship view of a glossary term: quality, ownership detail, relationships, hierarchy, history and open tasks.",
+    "path": "layouts/business-term/business-term-data-steward.layout.json"
+  },
+  "policy-compliance-officer": {
+    "persona": "Compliance Officer",
+    "use_case": "Policy management",
+    "industry": [
+      "Cross-industry"
+    ],
+    "audience": "Everyone",
+    "description": "Compliance view of a policy: type, effective period, review dates, owners and related assets.",
+    "path": "layouts/policy/policy-compliance-officer.layout.json"
+  }
+}

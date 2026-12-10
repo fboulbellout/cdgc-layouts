@@ -1,0 +1,75 @@
+{
+  "format": "cdgc-layout-export/1",
+  "exportedAt": "2026-12-10",
+  "source": {},
+  "layout": {
+    "name": "Business Term - Business User",
+    "description": "Plain-language view of a glossary term for business readers: definition, examples, format and who to ask.",
+    "kind": "page",
+    "assetType": "com.infa.ccgf.models.governance.BusinessTerm",
+    "order": 1,
+    "audience": {
+      "all": true
+    },
+    "tabs": [
+      {
+        "id": "overview",
+        "blocks": [
+          {
+            "layout": "vertical-split-aab",
+            "columns": [
+              [
+                {
+                  "widget": "description-attribute",
+                  "title": "Description"
+                },
+                {
+                  "widget": "governance-asset-attributes",
+                  "title": "Details",
+                  "columns": 2,
+                  "attributes": [
+                    "core.externalId",
+                    "com.infa.ccgf.models.governance.AliasNames",
+                    "com.infa.ccgf.models.governance.BusinessLogic",
+                    "com.infa.ccgf.models.governance.Examples",
+                    "com.infa.ccgf.models.governance.FormatType",
+                    "com.infa.ccgf.models.governance.isCDE",
+                    "com.infa.ccgf.models.governance.securityClassification"
+                  ]
+                }
+              ],
+              [
+                {
+                  "widget": "stakeholders-mini",
+                  "title": "Owners"
+                },
+                {
+                  "widget": "relationships-mini-widget",
+                  "title": "Related assets",
+                  "options": {
+                    "showEmptyPanel": true,
+                    "showRelationshipMiniFilters": {
+                      "viewClassTypes": [],
+                      "viewAssociationTypes": [],
+                      "selectAllClassTypes": true
+                    }
+                  }
+                },
+                {
+                  "widget": "life-cycle-properties",
+                  "title": "Status"
+                }
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "persona": {
+      "name": "Business User",
+      "goal": "Understand what a term means and who owns it"
+    }
+  },
+  "attributes": [],
+  "warnings": []
+}

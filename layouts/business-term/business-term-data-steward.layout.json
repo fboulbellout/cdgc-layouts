@@ -1,0 +1,272 @@
+{
+  "format": "cdgc-layout-export/1",
+  "exportedAt": "2026-12-10",
+  "source": {},
+  "layout": {
+    "name": "Business Term - Data Steward",
+    "description": "Stewardship view of a glossary term: quality, ownership detail, relationships, hierarchy, history and open tasks.",
+    "kind": "page",
+    "assetType": "com.infa.ccgf.models.governance.BusinessTerm",
+    "order": 1,
+    "audience": {
+      "all": true
+    },
+    "tabs": [
+      {
+        "id": "overview",
+        "blocks": [
+          {
+            "layout": "vertical-split-aab",
+            "columns": [
+              [
+                {
+                  "widget": "description-attribute",
+                  "title": "Description"
+                },
+                {
+                  "widget": "governance-asset-attributes",
+                  "title": "Details",
+                  "columns": 2,
+                  "attributes": [
+                    "core.externalId",
+                    "com.infa.ccgf.models.governance.AliasNames",
+                    "com.infa.ccgf.models.governance.BusinessLogic",
+                    "com.infa.ccgf.models.governance.Examples",
+                    "com.infa.ccgf.models.governance.FormatType",
+                    "com.infa.ccgf.models.governance.FormatDescription",
+                    "com.infa.ccgf.models.governance.isCDE",
+                    "com.infa.ccgf.models.governance.securityClassification",
+                    "core.lastReviewDate",
+                    "core.nextReviewDate"
+                  ]
+                }
+              ],
+              [
+                {
+                  "widget": "stakeholders-mini",
+                  "title": "Owners"
+                },
+                {
+                  "widget": "relationships-mini-widget",
+                  "title": "Related assets",
+                  "options": {
+                    "showEmptyPanel": true,
+                    "showRelationshipMiniFilters": {
+                      "viewClassTypes": [],
+                      "viewAssociationTypes": [],
+                      "selectAllClassTypes": true
+                    }
+                  }
+                },
+                {
+                  "widget": "dataquality-mini",
+                  "title": "Data Quality"
+                },
+                {
+                  "widget": "life-cycle-properties",
+                  "title": "Status"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "stakeholders",
+        "full": {
+          "widget": "stakeholders",
+          "title": "Stakeholders",
+          "options": {
+            "filterable": true,
+            "tableProps": {
+              "columnsOrder": [
+                "displayName",
+                "displayRoleName",
+                "displayEmail"
+              ],
+              "hiddenColumns": {
+                "userOrigin": true
+              },
+              "pageSize": 25,
+              "settings": {
+                "density": "cozy"
+              },
+              "showPreview": false,
+              "sortable": true,
+              "sortedColumns": {
+                "displayRoleName": "ascending"
+              }
+            }
+          }
+        }
+      },
+      {
+        "id": "relationships",
+        "full": {
+          "widget": "relationships",
+          "title": "",
+          "options": {
+            "defaultView": "graph",
+            "filterable": true,
+            "tableProps": {
+              "columnsOrder": [
+                "core.name",
+                "core.classType",
+                "path"
+              ],
+              "hiddenColumns": {
+                "core.location": true
+              },
+              "pageSize": 25,
+              "settings": {
+                "density": "cozy"
+              },
+              "showPreview": true,
+              "sortable": false
+            }
+          }
+        }
+      },
+      {
+        "id": "hierarchy",
+        "full": {
+          "widget": "hierarchy",
+          "title": "Content",
+          "options": {
+            "filterable": false,
+            "tableProps": {
+              "columnsOrder": [
+                "core.name",
+                "core.classType",
+                "core.description"
+              ],
+              "hiddenColumns": {},
+              "pageSize": 25,
+              "settings": {
+                "density": "cozy"
+              },
+              "showPreview": true,
+              "sortable": true
+            }
+          }
+        }
+      },
+      {
+        "id": "dq",
+        "sections": [
+          {
+            "widget": "dq-charts",
+            "title": ""
+          },
+          {
+            "widget": "rule-occurences",
+            "title": "Rule Occurrences",
+            "options": {
+              "filterable": true,
+              "tableProps": {
+                "columnsOrder": [
+                  "core.name",
+                  "com.infa.ccgf.models.governance.RuleType",
+                  "com.infa.ccgf.models.governance.value",
+                  "core.modifiedOn",
+                  "com.infa.ccgf.models.governance.totalCount",
+                  "com.infa.ccgf.models.governance.exception",
+                  "primaryDataElementName",
+                  "core.location",
+                  "secondaryDataElement",
+                  "core.description",
+                  "relatedRuleTemplate"
+                ],
+                "hiddenColumns": {},
+                "pageSize": 25,
+                "settings": {
+                  "density": "cozy"
+                },
+                "showPreview": false,
+                "sortable": true,
+                "sortedColumns": {
+                  "core.modifiedOn": "ascending"
+                }
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "tickets",
+        "full": {
+          "widget": "tickets",
+          "title": "Tickets",
+          "options": {
+            "filterable": true,
+            "tableProps": {
+              "columnsOrder": [
+                "com.infa.ccgf.models.issueManagement.issueTitle",
+                "description",
+                "com.infa.ccgf.models.issueManagement.issueType",
+                "com.infa.ccgf.models.issueManagement.issueStatus",
+                "asset",
+                "currentTaskOwner"
+              ],
+              "hiddenColumns": {
+                "core.createdOn": true
+              },
+              "pageSize": 25,
+              "settings": {
+                "density": "cozy"
+              },
+              "showPreview": true,
+              "sortable": true,
+              "sortedColumns": {
+                "core.createdOn": "descending"
+              }
+            }
+          }
+        }
+      },
+      {
+        "id": "history",
+        "full": {
+          "widget": "history",
+          "title": "Audit History",
+          "options": {
+            "filterable": true,
+            "tableProps": {
+              "columnsOrder": [
+                "core.timeseries.timestamp",
+                "core.classTypes",
+                "core.changedatacapture.operation",
+                "core.changedatacapture.attributes",
+                "core.changedatacapture.previousAttributes",
+                "core.changedatacapture.contentModifiedBy"
+              ],
+              "hiddenColumns": {
+                "core.changedatacapture.fromObjectClassType": true,
+                "core.changedatacapture.objectClassType": true,
+                "core.changedatacapture.objectLocations": true,
+                "core.changedatacapture.toObjectClassType": true,
+                "core.changedatacapture.traceId": true,
+                "core.events.eventClassType": true
+              },
+              "pageSize": 25,
+              "settings": {
+                "density": "cozy"
+              },
+              "showPreview": false,
+              "sortable": true,
+              "sortedColumns": {
+                "core.timeseries.timestamp": "descending"
+              }
+            }
+          }
+        }
+      }
+    ],
+    "persona": {
+      "name": "Data Steward",
+      "goal": "Curate, review and certify glossary terms"
+    }
+  },
+  "attributes": [],
+  "warnings": []
+}
